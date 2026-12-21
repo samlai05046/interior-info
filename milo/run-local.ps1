@@ -115,7 +115,7 @@ if (($Mode -eq "all" -or $Mode -eq "hunt") -and -not [string]::IsNullOrWhiteSpac
   try {
     $existingTitles = ($UseCases | ForEach-Object { "- $($_.title)" }) -join "`n"
     $huntPrompt = @"
-Existing workflows already on AtelierAI (DO NOT duplicate):
+Existing workflows already on RenderBrief (DO NOT duplicate):
 $existingTitles
 
 Curate 1 NEW, highly practical, studio-grade Interior Design AI workflow that saves real billable hours.
@@ -229,7 +229,7 @@ foreach ($item in $UseCases) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>$(Escape-Html $item.title) — AtelierAI</title>
+  <title>$(Escape-Html $item.title) — RenderBrief</title>
   <meta name="description" content="$(Escape-Html $item.summary)" />
   <link rel="canonical" href="$(Escape-Html "$BaseUrl/cases/$($item.slug).html")" />
   <link rel="stylesheet" href="../assets/styles.css" />
@@ -238,8 +238,8 @@ foreach ($item in $UseCases) {
   <header class="site-header">
     <div class="container header-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-mark">A</span>
-        <span class="brand-name">AtelierAI</span>
+        <span class="brand-mark">R</span>
+        <span class="brand-name">RenderBrief</span>
       </a>
       <a href="../index.html#directory" class="btn btn-outline btn-sm">&larr; Back to All Workflows</a>
     </div>
@@ -317,9 +317,9 @@ foreach ($u in $Top5) {
   $idx++
 }
 $NlMd = @"
-# The Spatial 5 — Weekly Issue ($Today)
+# RenderBrief Weekly — Weekly Issue ($Today)
 
-Welcome to **The Spatial 5** — five studio-tested AI workflows curated by a working interior designer.
+Welcome to **RenderBrief Weekly** — five studio-tested AI workflows curated by a working interior designer.
 
 ---
 
@@ -334,7 +334,7 @@ $Top3 = $UseCases | Select-Object -First 3
 $SocialLines = @("# Cold-Start Traffic Pack ($Today)`n`n> Spend 10 minutes a week posting 2–3 Pinterest Pins or 1 helpful Reddit post to drive free organic visitors from zero followers.`n")
 $pIdx = 1
 foreach ($u in $Top3) {
-  $SocialLines += "## Pinterest Pin #$pIdx`n- **Title:** $($u.title) | Interior Design AI Workflow`n- **Description:** $($u.summary) Save this workflow & copy the exact prompt on AtelierAI. #InteriorDesignAI #InteriorDesigner #HomeDesign #ArchViz`n- **Link:** $BaseUrl/cases/$($u.slug).html`n"
+  $SocialLines += "## Pinterest Pin #$pIdx`n- **Title:** $($u.title) | Interior Design AI Workflow`n- **Description:** $($u.summary) Save this workflow & copy the exact prompt on RenderBrief. #InteriorDesignAI #InteriorDesigner #HomeDesign #ArchViz`n- **Link:** $BaseUrl/cases/$($u.slug).html`n"
   $pIdx++
 }
 Write-Utf8NoBom (Join-Path $OutputDir "social\$Today.md") ($SocialLines -join "`n")

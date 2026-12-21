@@ -8,7 +8,7 @@ const I18N = {
     heroEyebrow: "Updated daily by Milo AI · Curated by a working Interior Designer",
     heroTitle: "Real AI Workflows for Interior Designers.",
     heroSub: "No hype, no gimmicks. Discover studio-tested AI workflows for SketchUp-to-render, FF&E sourcing, client proposals, and virtual staging — with copyable prompts.",
-    emailPlaceholder: "Enter your studio email for The Spatial 5...",
+    emailPlaceholder: "Enter your studio email for RenderBrief Weekly...",
     subscribeBtn: "Join Free Weekly Digest",
     formHint: "Every Monday morning · Top 5 interior design AI workflows · Unsubscribe anytime.",
     statWorkflows: "Curated Workflows",
@@ -23,12 +23,12 @@ const I18N = {
     sortTime: "Most Time Saved",
     toolsHeading: "Vetted AI Tool Stack for Interior Studios",
     toolsSub: "Tools actually used in residential & hospitality design pipelines — transparent pricing and best-fit use cases.",
-    newsletterHeading: "Inside The Spatial 5 Newsletter",
+    newsletterHeading: "Inside RenderBrief Weekly Newsletter",
     newsletterSub: "See what subscribers get every Monday morning (auto-compiled by Milo, approved in 5 minutes).",
     copyPrompt: "Copy Prompt",
     copied: "Copied!",
     tryTool: "Explore Tool ↗",
-    sponsorModalTitle: "Sponsor AtelierAI & The Spatial 5",
+    sponsorModalTitle: "Sponsor RenderBrief & RenderBrief Weekly",
     sponsorModalBody: "Put your interior design software, rendering engine, or material platform directly in front of practicing interior designers, architects, and home stagers.",
     workflowSteps: "Step-by-Step Studio Workflow",
     promptTitle: "Copyable Production Prompt",
@@ -43,7 +43,7 @@ const I18N = {
     heroEyebrow: "由 Milo AI 每日自動更新 · 業內室內設計師把關",
     heroTitle: "室內設計師專用嘅 AI 實戰工作流庫。",
     heroSub: "拒絕浮誇炒作。收錄真正幫工作室慳時間嘅 AI 流程：白模轉寫實渲染、軟裝 FF&E 清單、業主提案報價、毛胚虛擬佈置，附可直接複製嘅 Prompt。",
-    emailPlaceholder: "輸入你嘅電郵，免費訂閱《The Spatial 5》...",
+    emailPlaceholder: "輸入你嘅電郵，免費訂閱《RenderBrief Weekly》...",
     subscribeBtn: "免費訂閱每週精選",
     formHint: "逢星期一朝早發送 · 每週 5 個高價值室內設計 AI 用法 · 隨時取消。",
     statWorkflows: "已收錄實戰案例",
@@ -58,12 +58,12 @@ const I18N = {
     sortTime: "最慳時間",
     toolsHeading: "室內設計工作室精選 AI 工具棧",
     toolsSub: "真正落到地、幫到畫圖同提案嘅設計 AI 工具——清晰列明定位與收費。",
-    newsletterHeading: "《The Spatial 5》每週電子報預覽",
+    newsletterHeading: "《RenderBrief Weekly》每週電子報預覽",
     newsletterSub: "每逢星期一朝早由 Milo 自動彙整當週最實用 5 個案例，花 5 分鐘審閱即可發送。",
     copyPrompt: "複製 Prompt",
     copied: "已複製！",
     tryTool: "前往工具 ↗",
-    sponsorModalTitle: "贊助 AtelierAI 網站與電子報",
+    sponsorModalTitle: "贊助 RenderBrief 網站與電子報",
     sponsorModalBody: "將你嘅室內設計軟件、渲染工具或建材品牌，直接曝光喺活躍嘅全球室內設計師同建築師面前。",
     workflowSteps: "實戰操作步驟",
     promptTitle: "可直接複製嘅 Prompt 指令",
@@ -345,7 +345,7 @@ function openCaseModal(slug) {
         ? `<div class="designer-note-box"><strong>${escapeHtml(t("designerTipTitle"))}:</strong> ${escapeHtml(note)}</div>`
         : ""
     }
-    <p style="font-size:12px;color:var(--ink-subtle);margin-top:16px;">Source: ${escapeHtml(item.source || "AtelierAI Studio Curation")} · Added ${escapeHtml(item.dateAdded)}</p>
+    <p style="font-size:12px;color:var(--ink-subtle);margin-top:16px;">Source: ${escapeHtml(item.source || "RenderBrief Studio Curation")} · Added ${escapeHtml(item.dateAdded)}</p>
   `;
 
   document.getElementById("copy-prompt-btn").addEventListener("click", async () => {
@@ -373,8 +373,8 @@ function openSponsorModal() {
     <div style="background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:18px;margin:18px 0;">
       <strong>Weekly Featured Package — $${sponsor.weeklyPriceUsd || 250} / week</strong>
       <ul style="margin:10px 0 0;padding-left:20px;font-size:14px;color:var(--ink-muted);">
-        <li>Top pinned banner across the entire AtelierAI workflow directory (7 days)</li>
-        <li>Dedicated featured sponsor slot in Monday's <em>The Spatial 5</em> newsletter</li>
+        <li>Top pinned banner across the entire RenderBrief workflow directory (7 days)</li>
+        <li>Dedicated featured sponsor slot in Monday's <em>RenderBrief Weekly</em> newsletter</li>
         <li>Direct tracked link to your product, free trial, or landing page</li>
       </ul>
     </div>

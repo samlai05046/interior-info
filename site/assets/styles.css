@@ -775,6 +775,10 @@ a {
   color: var(--ink);
 }
 
+.modal-dialog .card-meta-top {
+  padding-right: 48px;
+}
+
 .modal-title {
   font-family: var(--font-serif);
   font-size: 32px;

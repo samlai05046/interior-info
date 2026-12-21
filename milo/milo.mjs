@@ -1,5 +1,5 @@
 /**
- * Milo — Self-Running AI Business Agent for AtelierAI
+ * Milo — Self-Running AI Business Agent for RenderBrief
  * Zero external dependencies (Node.js 20+ built-in fetch/fs).
  * Runs automatically via GitHub Actions on a FREE tier, powered by Gemini API.
  *
@@ -8,7 +8,7 @@
  *   node milo/milo.mjs weekly      (newsletter -> distribute -> build-seo)
  *   node milo/milo.mjs hunt        (scrape Reddit/RSS + Gemini curation)
  *   node milo/milo.mjs build-seo   (clean data + static SEO pages + sitemap + rss + bundle)
- *   node milo/milo.mjs newsletter  (compile The Spatial 5 issue + optional Buttondown push)
+ *   node milo/milo.mjs newsletter  (compile RenderBrief Weekly issue + optional Buttondown push)
  *   node milo/milo.mjs distribute  (generate Pinterest/Reddit/X cold-start posts)
  *   node milo/milo.mjs brief       (morning CEO report + reverse-prompting questions)
  */
@@ -120,6 +120,17 @@ async function callGemini(prompt, expectJson = false) {
   throw lastErr || new Error("Gemini API request failed");
 }
 
+const FALLBACK_STUDIO_TOPICS = [
+  "AI acoustic panel & ceiling baffle layout visualization for open-plan offices",
+  "Generating cohesive stone, wood & fabric material boards for client sign-off",
+  "AI-assisted lighting fixture specification & lumens planning for residential kitchens",
+  "Fast hospitality lobby & boutique hotel concept iterations from CAD elevations",
+  "Automating renovation site-visit punch lists & contractor follow-up emails with AI",
+  "Creating photorealistic bathroom vanity & tile pattern variations before ordering slabs",
+  "Using AI to translate residential design concepts into Instagram & Pinterest visual carousels",
+  "Rapid biophilic interior & indoor planter placement studies for commercial spaces"
+];
+
 async function fetchRedditCandidates() {
   const candidates = [];
   for (const src of CONFIG.agent.redditSources || []) {
@@ -128,7 +139,7 @@ async function fetchRedditCandidates() {
         src.query
       )}&restrict_sr=1&sort=top&t=week&limit=6`;
       const res = await fetch(url, {
-        headers: { "User-Agent": "AtelierAI-Milo/1.0 (Interior Design Curation Bot)" }
+        headers: { "User-Agent": "RenderBrief-Milo/1.0 (Interior Design Curation Bot)" }
       });
       if (!res.ok) continue;
       const json = await res.json();
@@ -144,7 +155,23 @@ async function fetchRedditCandidates() {
       console.warn(`[Milo] Reddit fetch skipped for r/${src.subreddit}: ${err.message}`);
     }
   }
-  return candidates.sort((a, b) => b.score - a.score).slice(0, 15);
+  if (candidates.length) {
+    return candidates.sort((a, b) => b.score - a.score).slice(0, 15);
+  }
+  // Fallback: pick fresh studio topics so Milo always curates valuable workflows even if Reddit blocks datacenter IPs
+  const daySeed = new Date().getDate() % FALLBACK_STUDIO_TOPICS.length;
+  return [
+    {
+      source: "Studio Workflow Research",
+      title: FALLBACK_STUDIO_TOPICS[daySeed],
+      text: "Practicing interior designers need repeatable, billable-hour-saving AI workflows for this exact studio task."
+    },
+    {
+      source: "Studio Workflow Research",
+      title: FALLBACK_STUDIO_TOPICS[(daySeed + 3) % FALLBACK_STUDIO_TOPICS.length],
+      text: "High-value workflow with concrete tools, steps, and a copyable production prompt."
+    }
+  ];
 }
 
 async function jobHunt() {
@@ -165,7 +192,7 @@ async function jobHunt() {
 Review these recent community discussions from Reddit (or if sparse, draw from real, current interior design studio AI workflows in 2026):
 ${JSON.stringify(candidates, null, 2)}
 
-Existing workflows already on AtelierAI (DO NOT duplicate these topics):
+Existing workflows already on RenderBrief (DO NOT duplicate these topics):
 - ${existingTitles}
 
 Task: Curate up to ${maxNew} NEW, practical, studio-grade Interior Design AI workflows that save real billable hours.
@@ -191,15 +218,25 @@ Return ONLY a JSON array of objects with this exact schema:
 ]
 `;
 
-  let curated = null;
+  let rawCurated = null;
   try {
-    curated = await callGemini(prompt, true);
+    rawCurated = await callGemini(prompt, true);
   } catch (err) {
     console.warn(`[Milo] Live hunt skipped due to AI error (site will still deploy): ${err.message}`);
     return { added: 0 };
   }
-  if (!Array.isArray(curated) || !curated.length) {
-    console.log("[Milo] No new cases returned.");
+
+  let curated = [];
+  if (Array.isArray(rawCurated)) {
+    curated = rawCurated;
+  } else if (rawCurated && typeof rawCurated === "object") {
+    const firstArray = Object.values(rawCurated).find((v) => Array.isArray(v));
+    if (firstArray) curated = firstArray;
+    else if (rawCurated.title) curated = [rawCurated];
+  }
+
+  if (!curated.length) {
+    console.log("[Milo] No new cases parsed from Gemini response.");
     return { added: 0 };
   }
 
@@ -249,7 +286,7 @@ function buildStaticCasePage(item) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${escapeHtml(item.title)} — AtelierAI</title>
+  <title>${escapeHtml(item.title)} — RenderBrief</title>
   <meta name="description" content="${escapeHtml(item.summary)}" />
   <link rel="canonical" href="${escapeHtml(canonical)}" />
   <meta property="og:title" content="${escapeHtml(item.title)}" />
@@ -262,8 +299,8 @@ function buildStaticCasePage(item) {
   <header class="site-header">
     <div class="container header-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-mark">A</span>
-        <span class="brand-name">AtelierAI</span>
+        <span class="brand-mark">R</span>
+        <span class="brand-name">RenderBrief</span>
       </a>
       <a href="../index.html#directory" class="btn btn-outline btn-sm">← Back to All Workflows</a>
     </div>
@@ -382,13 +419,13 @@ ${rssItems.join("\n")}
 }
 
 async function jobNewsletter() {
-  console.log("[Milo] Job 3: Compiling weekly newsletter (The Spatial 5)...");
+  console.log("[Milo] Job 3: Compiling weekly newsletter (RenderBrief Weekly)...");
   const useCases = readJson(path.join(DATA_DIR, "use-cases.json"), []);
   const prev = readJson(path.join(DATA_DIR, "latest-newsletter.json"), { issueNumber: 0 });
   const top5 = useCases.slice(0, 5);
   const nextIssue = (prev.issueNumber || 0) + 1;
 
-  let subject = `The Spatial 5 #${String(nextIssue).padStart(2, "0")}: ${top5[0]?.title || "Weekly Interior Design AI Workflows"}`;
+  let subject = `RenderBrief Weekly #${String(nextIssue).padStart(2, "0")}: ${top5[0]?.title || "Weekly Interior Design AI Workflows"}`;
   let intro =
     "Five studio-tested AI workflows for interior designers curated this week — zero hype, copyable prompts inside.";
   let takeaway =
@@ -397,7 +434,7 @@ async function jobNewsletter() {
   if (GEMINI_API_KEY) {
     try {
       const aiIssue = await callGemini(
-        `Write Issue #${nextIssue} of "The Spatial 5" newsletter for interior designers based on these 5 workflows:\n${JSON.stringify(
+        `Write Issue #${nextIssue} of "RenderBrief Weekly" newsletter for interior designers based on these 5 workflows:\n${JSON.stringify(
           top5.map((u) => ({ title: u.title, summary: u.summary, timeSaved: u.timeSavedLabel })),
           null,
           2
@@ -510,7 +547,7 @@ async function jobBrief(huntResult = { added: 0 }) {
   if (GEMINI_API_KEY) {
     try {
       const text = await callGemini(
-        `You are Milo reporting to the founder of AtelierAI (a practicing interior designer running this micro-business in ~25 min/week).\nCurrent catalog stats:\n- Total workflows: ${
+        `You are Milo reporting to the founder of RenderBrief (a practicing interior designer running this micro-business in ~25 min/week).\nCurrent catalog stats:\n- Total workflows: ${
           useCases.length
         }\n- New added today: ${huntResult.added}\n- Category breakdown: ${JSON.stringify(
           byCategory

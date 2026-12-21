@@ -406,7 +406,7 @@ window.__ATELIER_BUNDLE__ = {
                       "pricing":  "Freemium / $29+/mo",
                       "bestFor":  "Fast floor plans to 4K cloud renders with massive real furniture catalog",
                       "affiliateProgram":  "Up to 20–30% affiliate commission",
-                      "url":  "https://www.coohom.com/?utm_source=atelierai",
+                      "url":  "https://www.coohom.com/?utm_source=renderbrief",
                       "rating":  "4.8"
                   },
                   {
@@ -416,7 +416,7 @@ window.__ATELIER_BUNDLE__ = {
                       "pricing":  "Freemium / $29/mo",
                       "bestFor":  "Keeping exact room geometry \u0026 furniture placement during style restyling",
                       "affiliateProgram":  "25% recurring affiliate commission",
-                      "url":  "https://www.spacely.ai/?utm_source=atelierai",
+                      "url":  "https://www.spacely.ai/?utm_source=renderbrief",
                       "rating":  "4.7"
                   },
                   {
@@ -426,7 +426,7 @@ window.__ATELIER_BUNDLE__ = {
                       "pricing":  "Freemium / $9.9/mo",
                       "bestFor":  "Turning 2D CAD floor plans into interactive 3D rooms quickly",
                       "affiliateProgram":  "Up to 25% affiliate commission",
-                      "url":  "https://www.homestyler.com/?utm_source=atelierai",
+                      "url":  "https://www.homestyler.com/?utm_source=renderbrief",
                       "rating":  "4.6"
                   },
                   {
@@ -436,7 +436,7 @@ window.__ATELIER_BUNDLE__ = {
                       "pricing":  "$10–$30/mo",
                       "bestFor":  "Editorial-grade moodboards, millwork details \u0026 lighting atmosphere studies",
                       "affiliateProgram":  "Traffic driver / Prompt pack upsell",
-                      "url":  "https://www.midjourney.com/?utm_source=atelierai",
+                      "url":  "https://www.midjourney.com/?utm_source=renderbrief",
                       "rating":  "4.9"
                   },
                   {
@@ -446,7 +446,7 @@ window.__ATELIER_BUNDLE__ = {
                       "pricing":  "$14+/mo",
                       "bestFor":  "Empty-room virtual staging and fast kitchen/bath finish swaps",
                       "affiliateProgram":  "20% recurring affiliate commission",
-                      "url":  "https://www.reimaginehome.ai/?utm_source=atelierai",
+                      "url":  "https://www.reimaginehome.ai/?utm_source=renderbrief",
                       "rating":  "4.6"
                   },
                   {
@@ -456,15 +456,15 @@ window.__ATELIER_BUNDLE__ = {
                       "pricing":  "Freemium / $24/mo",
                       "bestFor":  "Live SketchUp/Rhino viewport rendering and photorealistic texture upscaling",
                       "affiliateProgram":  "Creator partner program",
-                      "url":  "https://www.krea.ai/?utm_source=atelierai",
+                      "url":  "https://www.krea.ai/?utm_source=renderbrief",
                       "rating":  "4.8"
                   }
               ],
     "newsletter":  {
                        "issueNumber":  1,
                        "date":  "2026-12-21",
-                       "subject":  "The Spatial 5 #01: Turn SketchUp White Models into Editorial Renders in 90 Seconds",
-                       "intro":  "Welcome to The Spatial 5 — five practical, studio-tested AI workflows curated by a working interior designer. Zero hype, just repeatable systems that save real billable hours.",
+                       "subject":  "RenderBrief Weekly #01: Turn SketchUp White Models into Editorial Renders in 90 Seconds",
+                       "intro":  "Welcome to RenderBrief Weekly — five practical, studio-tested AI workflows curated by a working interior designer. Zero hype, just repeatable systems that save real billable hours.",
                        "featuredSlug":  "sketchup-white-model-to-editorial-render",
                        "highlights":  [
                                           "SketchUp white-model to photoreal render without losing millwork geometry",
@@ -482,11 +482,11 @@ window.__ATELIER_BUNDLE__ = {
                    },
     "config":  {
                    "brand":  {
-                                 "name":  "AtelierAI",
+                                 "name":  "RenderBrief",
                                  "tagline":  "Daily AI Workflows \u0026 Tools Curated by an Interior Designer",
                                  "siteUrl":  "https://samlai05046.github.io/interior-info",
                                  "contactEmail":  "hello@example.com",
-                                 "newsletterName":  "The Spatial 5",
+                                 "newsletterName":  "RenderBrief Weekly",
                                  "newsletterSchedule":  "Every Monday morning"
                              },
                    "monetization":  {
@@ -497,7 +497,7 @@ window.__ATELIER_BUNDLE__ = {
                                                         "headline":  "Put your interior design tool or material brand in front of working designers every week.",
                                                         "ctaText":  "Book a Weekly Slot ($250/wk)",
                                                         "ctaUrl":  "#sponsor-modal",
-                                                        "bookingUrl":  "mailto:hello@example.com?subject=AtelierAI%20Weekly%20Sponsorship%20Inquiry",
+                                                        "bookingUrl":  "mailto:hello@example.com?subject=RenderBrief%20Weekly%20Sponsorship%20Inquiry",
                                                         "weeklyPriceUsd":  250
                                                     },
                                         "newsletter":  {
@@ -506,19 +506,19 @@ window.__ATELIER_BUNDLE__ = {
                                                            "note":  "Paste your free Buttondown, Beehiiv, or Formspree form URL here when ready to go live."
                                                        },
                                         "affiliateLinks":  {
-                                                               "Coohom":  "https://www.coohom.com/?utm_source=atelierai",
-                                                               "Homestyler":  "https://www.homestyler.com/?utm_source=atelierai",
-                                                               "Spacely AI":  "https://www.spacely.ai/?utm_source=atelierai",
-                                                               "ReimagineHome":  "https://www.reimaginehome.ai/?utm_source=atelierai",
-                                                               "Midjourney":  "https://www.midjourney.com/?utm_source=atelierai",
-                                                               "Magnific AI":  "https://magnific.ai/?utm_source=atelierai",
-                                                               "Krea AI":  "https://www.krea.ai/?utm_source=atelierai",
-                                                               "Vizcom":  "https://www.vizcom.ai/?utm_source=atelierai",
-                                                               "Foyr Neo":  "https://foyr.com/?utm_source=atelierai",
-                                                               "ChatGPT":  "https://chatgpt.com/?utm_source=atelierai",
-                                                               "Gemini":  "https://gemini.google.com/?utm_source=atelierai",
-                                                               "SketchUp":  "https://www.sketchup.com/?utm_source=atelierai",
-                                                               "Pinterest":  "https://www.pinterest.com/?utm_source=atelierai"
+                                                               "Coohom":  "https://www.coohom.com/?utm_source=renderbrief",
+                                                               "Homestyler":  "https://www.homestyler.com/?utm_source=renderbrief",
+                                                               "Spacely AI":  "https://www.spacely.ai/?utm_source=renderbrief",
+                                                               "ReimagineHome":  "https://www.reimaginehome.ai/?utm_source=renderbrief",
+                                                               "Midjourney":  "https://www.midjourney.com/?utm_source=renderbrief",
+                                                               "Magnific AI":  "https://magnific.ai/?utm_source=renderbrief",
+                                                               "Krea AI":  "https://www.krea.ai/?utm_source=renderbrief",
+                                                               "Vizcom":  "https://www.vizcom.ai/?utm_source=renderbrief",
+                                                               "Foyr Neo":  "https://foyr.com/?utm_source=renderbrief",
+                                                               "ChatGPT":  "https://chatgpt.com/?utm_source=renderbrief",
+                                                               "Gemini":  "https://gemini.google.com/?utm_source=renderbrief",
+                                                               "SketchUp":  "https://www.sketchup.com/?utm_source=renderbrief",
+                                                               "Pinterest":  "https://www.pinterest.com/?utm_source=renderbrief"
                                                            }
                                     }
                }
