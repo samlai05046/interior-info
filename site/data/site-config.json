@@ -1,42 +1,42 @@
 {
-    "brand":  {
-                  "name":  "AtelierAI",
-                  "tagline":  "Daily AI Workflows \u0026 Tools Curated by an Interior Designer",
-                  "siteUrl":  "https://samlai05046.github.io/interior-info",
-                  "contactEmail":  "hello@example.com",
-                  "newsletterName":  "The Spatial 5",
-                  "newsletterSchedule":  "Every Monday morning"
-              },
-    "monetization":  {
-                         "sponsor":  {
-                                         "enabled":  true,
-                                         "badge":  "FEATURED PARTNER",
-                                         "name":  "Your Brand Here — Reach Interior Designers",
-                                         "headline":  "Put your interior design tool or material brand in front of working designers every week.",
-                                         "ctaText":  "Book a Weekly Slot ($250/wk)",
-                                         "ctaUrl":  "#sponsor-modal",
-                                         "bookingUrl":  "mailto:hello@example.com?subject=AtelierAI%20Weekly%20Sponsorship%20Inquiry",
-                                         "weeklyPriceUsd":  250
-                                     },
-                         "newsletter":  {
-                                            "provider":  "demo",
-                                            "formActionUrl":  "",
-                                            "note":  "Paste your free Buttondown, Beehiiv, or Formspree form URL here when ready to go live."
-                                        },
-                         "affiliateLinks":  {
-                                                "Coohom":  "https://www.coohom.com/?utm_source=atelierai",
-                                                "Homestyler":  "https://www.homestyler.com/?utm_source=atelierai",
-                                                "Spacely AI":  "https://www.spacely.ai/?utm_source=atelierai",
-                                                "ReimagineHome":  "https://www.reimaginehome.ai/?utm_source=atelierai",
-                                                "Midjourney":  "https://www.midjourney.com/?utm_source=atelierai",
-                                                "Magnific AI":  "https://magnific.ai/?utm_source=atelierai",
-                                                "Krea AI":  "https://www.krea.ai/?utm_source=atelierai",
-                                                "Vizcom":  "https://www.vizcom.ai/?utm_source=atelierai",
-                                                "Foyr Neo":  "https://foyr.com/?utm_source=atelierai",
-                                                "ChatGPT":  "https://chatgpt.com/?utm_source=atelierai",
-                                                "Gemini":  "https://gemini.google.com/?utm_source=atelierai",
-                                                "SketchUp":  "https://www.sketchup.com/?utm_source=atelierai",
-                                                "Pinterest":  "https://www.pinterest.com/?utm_source=atelierai"
-                                            }
-                     }
+  "brand": {
+    "name": "AtelierAI",
+    "tagline": "Daily AI Workflows & Tools Curated by an Interior Designer",
+    "siteUrl": "https://samlai05046.github.io/interior-info",
+    "contactEmail": "hello@example.com",
+    "newsletterName": "The Spatial 5",
+    "newsletterSchedule": "Every Monday morning"
+  },
+  "monetization": {
+    "sponsor": {
+      "enabled": true,
+      "badge": "FEATURED PARTNER",
+      "name": "Your Brand Here — Reach Interior Designers",
+      "headline": "Put your interior design tool or material brand in front of working designers every week.",
+      "ctaText": "Book a Weekly Slot ($250/wk)",
+      "ctaUrl": "#sponsor-modal",
+      "bookingUrl": "mailto:hello@example.com?subject=AtelierAI%20Weekly%20Sponsorship%20Inquiry",
+      "weeklyPriceUsd": 250
+    },
+    "newsletter": {
+      "provider": "demo",
+      "formActionUrl": "",
+      "note": "Paste your free Buttondown, Beehiiv, or Formspree form URL here when ready to go live."
+    },
+    "affiliateLinks": {
+      "Coohom": "https://www.coohom.com/?utm_source=atelierai",
+      "Homestyler": "https://www.homestyler.com/?utm_source=atelierai",
+      "Spacely AI": "https://www.spacely.ai/?utm_source=atelierai",
+      "ReimagineHome": "https://www.reimaginehome.ai/?utm_source=atelierai",
+      "Midjourney": "https://www.midjourney.com/?utm_source=atelierai",
+      "Magnific AI": "https://magnific.ai/?utm_source=atelierai",
+      "Krea AI": "https://www.krea.ai/?utm_source=atelierai",
+      "Vizcom": "https://www.vizcom.ai/?utm_source=atelierai",
+      "Foyr Neo": "https://foyr.com/?utm_source=atelierai",
+      "ChatGPT": "https://chatgpt.com/?utm_source=atelierai",
+      "Gemini": "https://gemini.google.com/?utm_source=atelierai",
+      "SketchUp": "https://www.sketchup.com/?utm_source=atelierai",
+      "Pinterest": "https://www.pinterest.com/?utm_source=atelierai"
+    }
+  }
 }

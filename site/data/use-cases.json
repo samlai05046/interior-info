@@ -8,8 +8,16 @@
     "difficulty": "Beginner",
     "timeSavedHours": 6,
     "timeSavedLabel": "Saves 6 hrs / room",
-    "tools": ["SketchUp", "Spacely AI", "Krea AI"],
-    "styles": ["Japandi", "Minimalist", "Residential"],
+    "tools": [
+      "SketchUp",
+      "Spacely AI",
+      "Krea AI"
+    ],
+    "styles": [
+      "Japandi",
+      "Minimalist",
+      "Residential"
+    ],
     "dateAdded": "2026-12-21",
     "source": "Curated from r/Sketchup & Studio Workflow",
     "upvotes": 148,
@@ -35,8 +43,14 @@
     "difficulty": "Beginner",
     "timeSavedHours": 3,
     "timeSavedLabel": "Saves 3 hrs / client",
-    "tools": ["Gemini", "Pinterest"],
-    "styles": ["All Styles", "Client Intake"],
+    "tools": [
+      "Gemini",
+      "Pinterest"
+    ],
+    "styles": [
+      "All Styles",
+      "Client Intake"
+    ],
     "dateAdded": "2026-12-20",
     "source": "Curated from r/interiordesigners",
     "upvotes": 132,
@@ -61,8 +75,15 @@
     "difficulty": "Beginner",
     "timeSavedHours": 4,
     "timeSavedLabel": "Saves 4 hrs / revision",
-    "tools": ["ReimagineHome", "Gemini"],
-    "styles": ["Kitchen", "Renovation", "Modern Organic"],
+    "tools": [
+      "ReimagineHome",
+      "Gemini"
+    ],
+    "styles": [
+      "Kitchen",
+      "Renovation",
+      "Modern Organic"
+    ],
     "dateAdded": "2026-12-19",
     "source": "Curated from r/InteriorDesign",
     "upvotes": 119,
@@ -87,8 +108,15 @@
     "difficulty": "Beginner",
     "timeSavedHours": 3.5,
     "timeSavedLabel": "Saves 3.5 hrs / room",
-    "tools": ["Gemini", "ChatGPT"],
-    "styles": ["FF&E", "Procurement", "Residential"],
+    "tools": [
+      "Gemini",
+      "ChatGPT"
+    ],
+    "styles": [
+      "FF&E",
+      "Procurement",
+      "Residential"
+    ],
     "dateAdded": "2026-12-18",
     "source": "Curated from Studio Operations Workflow",
     "upvotes": 114,
@@ -113,8 +141,15 @@
     "difficulty": "Beginner",
     "timeSavedHours": 5,
     "timeSavedLabel": "Saves 5 hrs / unit",
-    "tools": ["Coohom", "Homestyler"],
-    "styles": ["Space Planning", "3D Walkthrough", "Residential"],
+    "tools": [
+      "Coohom",
+      "Homestyler"
+    ],
+    "styles": [
+      "Space Planning",
+      "3D Walkthrough",
+      "Residential"
+    ],
     "dateAdded": "2026-12-17",
     "source": "Curated from r/InteriorDesign",
     "upvotes": 108,
@@ -140,8 +175,14 @@
     "difficulty": "Intermediate",
     "timeSavedHours": 4,
     "timeSavedLabel": "Saves 4 hrs / concept",
-    "tools": ["Midjourney"],
-    "styles": ["Bespoke Millwork", "Warm Modern", "Hospitality"],
+    "tools": [
+      "Midjourney"
+    ],
+    "styles": [
+      "Bespoke Millwork",
+      "Warm Modern",
+      "Hospitality"
+    ],
     "dateAdded": "2026-12-16",
     "source": "Curated from r/midjourney & archviz",
     "upvotes": 102,
@@ -166,8 +207,15 @@
     "difficulty": "Beginner",
     "timeSavedHours": 3,
     "timeSavedLabel": "Saves 3 hrs / listing",
-    "tools": ["ReimagineHome", "Spacely AI"],
-    "styles": ["Home Staging", "Real Estate", "Contemporary"],
+    "tools": [
+      "ReimagineHome",
+      "Spacely AI"
+    ],
+    "styles": [
+      "Home Staging",
+      "Real Estate",
+      "Contemporary"
+    ],
     "dateAdded": "2026-12-15",
     "source": "Curated from r/HomeStaging & r/InteriorDesign",
     "upvotes": 97,
@@ -192,8 +240,15 @@
     "difficulty": "Intermediate",
     "timeSavedHours": 5,
     "timeSavedLabel": "Saves 5 hrs / concept",
-    "tools": ["Vizcom", "Krea AI"],
-    "styles": ["Hand Sketch", "Hospitality", "Concept"],
+    "tools": [
+      "Vizcom",
+      "Krea AI"
+    ],
+    "styles": [
+      "Hand Sketch",
+      "Hospitality",
+      "Concept"
+    ],
     "dateAdded": "2026-12-14",
     "source": "Curated from r/archviz",
     "upvotes": 94,
@@ -218,8 +273,15 @@
     "difficulty": "Beginner",
     "timeSavedHours": 2.5,
     "timeSavedLabel": "Saves 2.5 hrs / room",
-    "tools": ["Krea AI", "Gemini"],
-    "styles": ["Lighting Design", "Hospitality", "Luxury Residential"],
+    "tools": [
+      "Krea AI",
+      "Gemini"
+    ],
+    "styles": [
+      "Lighting Design",
+      "Hospitality",
+      "Luxury Residential"
+    ],
     "dateAdded": "2026-12-13",
     "source": "Curated from r/archviz",
     "upvotes": 89,
@@ -244,8 +306,15 @@
     "difficulty": "Beginner",
     "timeSavedHours": 2,
     "timeSavedLabel": "Saves 2 hrs / proposal",
-    "tools": ["Gemini", "ChatGPT"],
-    "styles": ["Business Ops", "Freelance", "Proposals"],
+    "tools": [
+      "Gemini",
+      "ChatGPT"
+    ],
+    "styles": [
+      "Business Ops",
+      "Freelance",
+      "Proposals"
+    ],
     "dateAdded": "2026-12-12",
     "source": "Curated from r/interiordesigners",
     "upvotes": 86,
@@ -270,8 +339,15 @@
     "difficulty": "Intermediate",
     "timeSavedHours": 3,
     "timeSavedLabel": "Saves 3 hrs / project",
-    "tools": ["Gemini", "Coohom"],
-    "styles": ["Small Spaces", "Urban Apartment", "Space Planning"],
+    "tools": [
+      "Gemini",
+      "Coohom"
+    ],
+    "styles": [
+      "Small Spaces",
+      "Urban Apartment",
+      "Space Planning"
+    ],
     "dateAdded": "2026-12-11",
     "source": "Curated from r/DesignMyRoom",
     "upvotes": 83,
@@ -296,8 +372,15 @@
     "difficulty": "Beginner",
     "timeSavedHours": 4,
     "timeSavedLabel": "Saves 4 hrs / week",
-    "tools": ["Gemini", "Pinterest"],
-    "styles": ["Studio Marketing", "Pinterest SEO", "Content"],
+    "tools": [
+      "Gemini",
+      "Pinterest"
+    ],
+    "styles": [
+      "Studio Marketing",
+      "Pinterest SEO",
+      "Content"
+    ],
     "dateAdded": "2026-12-10",
     "source": "Curated from Design Studio Marketing Playbook",
     "upvotes": 91,

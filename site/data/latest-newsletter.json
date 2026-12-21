@@ -1,20 +1,20 @@
 {
-  "issueNumber": 1,
+  "issueNumber": 2,
   "date": "2026-12-21",
-  "subject": "The Spatial 5 #01: Turn SketchUp White Models into Editorial Renders in 90 Seconds",
-  "intro": "Welcome to The Spatial 5 — five practical, studio-tested AI workflows curated by a working interior designer. Zero hype, just repeatable systems that save real billable hours.",
+  "subject": "The Spatial 5 #2: SketchUp to Photoreal in 90 Seconds & Faster FF&E Schedules",
+  "intro": "Welcome back to AtelierAI's weekly roundup of tactical, field-tested AI workflows built strictly for interior designers. This issue cuts out the industry hype to focus on five direct ways to slash billable hours during schematic design and client revisions.",
   "featuredSlug": "sketchup-white-model-to-editorial-render",
   "highlights": [
-    "SketchUp white-model to photoreal render without losing millwork geometry",
-    "3-minute client material swap: oak vs. walnut cabinetry on site",
-    "Auto-generating structured FF&E procurement specs from a moodboard image",
-    "Virtual staging empty listings with consistent natural light direction",
-    "Turning messy client Pinterest boards into a cohesive Design Brief PDF"
+    "SketchUp White Model to Editorial Photoreal Render in 90 Seconds",
+    "Turn a Chaotic Client Pinterest Board into a Cohesive Design Brief",
+    "3-Minute Kitchen Finish & Countertop Swap During Client Reviews",
+    "Auto-Draft an FF&E Spec Schedule & Sourcing Checklist from a Concept Image",
+    "Convert a 2D Floor Plan PDF into an Interactive 3D Room in 15 Minutes"
   ],
-  "designerTakeaway": "The designers winning with AI right now aren't replacing CAD or SketchUp — they're eliminating the 6-hour blank-page and preliminary rendering bottleneck before Schematic Design sign-off.",
+  "designerTakeaway": "Stop treating AI like an all-or-nothing room generator and start plugging it into your existing CAD and client review bottlenecks. Protecting your design hours means mastering precise control over materials, geometry, and spec sheets.",
   "sponsor": {
-    "name": "Sponsor Slot Open",
-    "blurb": "Reach interior designers, architects & home stagers actively adopting AI tools. Book next Monday's issue.",
-    "cta": "Reserve This Slot"
+    "name": "Your Brand Here — Reach Interior Designers",
+    "blurb": "Put your interior design tool or material brand in front of working designers every week.",
+    "cta": "Book a Weekly Slot ($250/wk)"
   }
 }
