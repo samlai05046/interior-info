@@ -1,5 +1,72 @@
 [
   {
+    "id": "uc-014",
+    "slug": "ai-acoustic-panel-ceiling-baffle-layout-visualization-for-open-plan-offi",
+    "title": "AI Acoustic Panel & Ceiling Baffle Layout Visualization for Open-Plan Offices",
+    "titleZh": "開放式辦公室吸音板與天花板隔柵佈局的 AI 視覺化設計",
+    "category": "Floor Plans & Space Planning",
+    "difficulty": "Pro",
+    "timeSavedHours": 5,
+    "timeSavedLabel": "Saves 5 hrs / project",
+    "tools": [
+      "Revit",
+      "Spacely AI",
+      "Midjourney"
+    ],
+    "styles": [
+      "Biophilic Commercial",
+      "Contemporary Corporate",
+      "Industrial Tech"
+    ],
+    "source": "Studio Workflow Research",
+    "summary": "Balancing acoustic performance with ceiling aesthetics in open-plan workspaces is notoriously tedious. Use AI to rapidly explore wood baffle layouts, felt acoustic panels, and integrated linear lighting configurations.",
+    "summaryZh": "在開放式辦公空間中平衡吸音效能與天花板美學往往十分耗時。利用 AI 快速探索木質隔柵佈局、聚酯纖維吸音板與嵌入式線燈的組合配置。",
+    "steps": [
+      "Render a bare open-plan ceiling wireframe or white model from your BIM software.",
+      "Feed the viewport into Midjourney or Spacely AI with custom ceiling acoustic system parameters.",
+      "Test alternating wood-grain felt baffles with recessed LED channels for rhythm and scale.",
+      "Export the top variations to include in your initial reflected ceiling plan (RCP) presentation."
+    ],
+    "prompt": "Reflected ceiling plan perspective of a modern open-plan tech office, vertical wooden acoustic baffles alternating with black felt panels, integrated minimalist linear LED architectural lighting, commercial interior design, photorealistic, high-end corporate workspace --ar 16:9 --v 6.0",
+    "designerNote": "Ensure your ceiling height specs are clearly communicated in the prompt so the AI doesn't compress the vertical volume, keeping the baffle drop realistic for HVAC clearance.",
+    "designerNoteZh": "確保在提示詞中清楚傳達天花板淨高數據，避免 AI 壓縮垂直空間，確保隔柵下垂高度符合空調設備的實際淨空需求。",
+    "dateAdded": "2026-12-21",
+    "upvotes": 54
+  },
+  {
+    "id": "uc-013",
+    "slug": "photorealistic-bathroom-vanity-tile-pattern-variations-before-ordering-s",
+    "title": "Photorealistic Bathroom Vanity & Tile Pattern Variations Before Ordering Slabs",
+    "titleZh": "落單前利用 AI 生成衛浴洗手台與磁磚拼貼變化，確保視覺效果完美",
+    "category": "3D Rendering & Visualization",
+    "difficulty": "Intermediate",
+    "timeSavedHours": 4,
+    "timeSavedLabel": "Saves 4 hrs / project",
+    "tools": [
+      "Midjourney",
+      "Photoshop Generative Fill"
+    ],
+    "styles": [
+      "Modern Minimalist",
+      "Wabi-Sabi",
+      "Luxury Spa"
+    ],
+    "source": "Studio Workflow Research",
+    "summary": "Skip tedious manual tile-mapping and rendering iterations. Instantly visualize book-matched marble slabs and complex tile layouts to lock in client sign-off before committing to costly stone fabrication.",
+    "summaryZh": "免去繁瑣的手動磁磚對花與渲染調整。在投入昂貴的石材加工前，即時視覺化對花大理石與複雜的磁磚鋪貼，迅速取得業主確認。",
+    "steps": [
+      "Export a clean line drawing or base render of the bathroom vanity wall from SketchUp or Revit.",
+      "Import into Midjourney or use Photoshop Generative Fill with a precise stone and tile texture prompt.",
+      "Lock in the tile grout lines and vein direction using regional reference images.",
+      "Present 3 distinct stone and tile pattern variations side-by-side during the client design review."
+    ],
+    "prompt": "Interior architecture elevation of a luxury master bathroom vanity wall, large-format terrazzo tiles with delicate brass inlay accents, vertical fluted oak cabinetry below, warm 3000K integrated LED mirror lighting, photorealistic architectural photography, 8k resolution, photorealistic material textures --ar 4:5 --v 6.0",
+    "designerNote": "Always specify the grout line width and tile dimensions in your prompt to prevent AI from generating unrealistic, oversized stone slabs that break real-world constructability.",
+    "designerNoteZh": "在提示詞中務必指定磚縫寬度與磁磚尺寸，避免 AI 生成出不符合現實施工可能性的過大石材尺寸。",
+    "dateAdded": "2026-12-21",
+    "upvotes": 38
+  },
+  {
     "id": "uc-001",
     "slug": "sketchup-white-model-to-editorial-render",
     "title": "SketchUp White Model to Editorial Photoreal Render in 90 Seconds",
