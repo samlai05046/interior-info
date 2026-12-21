@@ -68,7 +68,7 @@ function Invoke-Gemini([string]$Prompt, [bool]$ExpectJson = $false) {
   if ([string]::IsNullOrWhiteSpace($GeminiKey) -or $GeminiKey -eq "paste_your_free_gemini_api_key_here") {
     return $null
   }
-  $model = if ($Config.agent.geminiModel) { $Config.agent.geminiModel } else { "gemini-2.5-flash" }
+  $model = if ($Config.agent.geminiModel) { $Config.agent.geminiModel } else { "gemini-3.5-flash-lite" }
   $uri = "https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=$([uri]::EscapeDataString($GeminiKey))"
   $genConfig = @{ temperature = $(if ($ExpectJson) { 0.4 } else { 0.7 }) }
   if ($ExpectJson) { $genConfig.responseMimeType = "application/json" }

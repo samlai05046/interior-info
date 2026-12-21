@@ -77,10 +77,8 @@ async function callGemini(prompt, expectJson = false) {
     console.log("[Milo] No GEMINI_API_KEY found — skipping live AI generation.");
     return null;
   }
-  const model = CONFIG.agent.geminiModel || "gemini-2.5-flash";
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(
-    GEMINI_API_KEY
-  )}`;
+  const primaryModel = CONFIG.agent.geminiModel || "gemini-3.5-flash-lite";
+  const modelsToTry = Array.from(new Set([primaryModel, "gemini-3.5-flash-lite", "gemini-2.5-flash-lite"]));
   const body = {
     system_instruction: {
       parts: [{ text: `You are Milo, an autonomous AI business operator.\n\n${IDENTITY}` }]
@@ -92,24 +90,34 @@ async function callGemini(prompt, expectJson = false) {
     }
   };
 
-  const res = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body)
-  });
+  let lastErr = null;
+  for (const model of modelsToTry) {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(
+      GEMINI_API_KEY
+    )}`;
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body)
+    });
 
-  if (!res.ok) {
+    if (res.ok) {
+      const data = await res.json();
+      const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+      if (expectJson) {
+        const cleaned = text.replace(/^```json\s*/i, "").replace(/```$/i, "").trim();
+        return JSON.parse(cleaned);
+      }
+      return text.trim();
+    }
+
     const errText = await res.text();
-    throw new Error(`Gemini API ${res.status}: ${errText.slice(0, 300)}`);
+    lastErr = new Error(`Gemini API (${model}) ${res.status}: ${errText.slice(0, 300)}`);
+    if (res.status !== 404) break;
+    console.warn(`[Milo] Model ${model} unavailable (404), trying next fallback...`);
   }
 
-  const data = await res.json();
-  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-  if (expectJson) {
-    const cleaned = text.replace(/^```json\s*/i, "").replace(/```$/i, "").trim();
-    return JSON.parse(cleaned);
-  }
-  return text.trim();
+  throw lastErr || new Error("Gemini API request failed");
 }
 
 async function fetchRedditCandidates() {
@@ -183,7 +191,13 @@ Return ONLY a JSON array of objects with this exact schema:
 ]
 `;
 
-  const curated = await callGemini(prompt, true);
+  let curated = null;
+  try {
+    curated = await callGemini(prompt, true);
+  } catch (err) {
+    console.warn(`[Milo] Live hunt skipped due to AI error (site will still deploy): ${err.message}`);
+    return { added: 0 };
+  }
   if (!Array.isArray(curated) || !curated.length) {
     console.log("[Milo] No new cases returned.");
     return { added: 0 };
