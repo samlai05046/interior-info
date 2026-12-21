@@ -1,0 +1,62 @@
+[
+  {
+    "id": "coohom",
+    "name": "Coohom",
+    "category": "3D Floor Plan & Cloud Render",
+    "pricing": "Freemium / $29+/mo",
+    "bestFor": "Fast floor plans to 4K cloud renders with massive real furniture catalog",
+    "affiliateProgram": "Up to 20–30% affiliate commission",
+    "url": "https://www.coohom.com/?utm_source=atelierai",
+    "rating": "4.8"
+  },
+  {
+    "id": "spacely-ai",
+    "name": "Spacely AI",
+    "category": "Sketch-to-Render & Style Transfer",
+    "pricing": "Freemium / $29/mo",
+    "bestFor": "Keeping exact room geometry & furniture placement during style restyling",
+    "affiliateProgram": "25% recurring affiliate commission",
+    "url": "https://www.spacely.ai/?utm_source=atelierai",
+    "rating": "4.7"
+  },
+  {
+    "id": "homestyler",
+    "name": "Homestyler",
+    "category": "3D Modeling & AI Modeler",
+    "pricing": "Freemium / $9.9/mo",
+    "bestFor": "Turning 2D CAD floor plans into interactive 3D rooms quickly",
+    "affiliateProgram": "Up to 25% affiliate commission",
+    "url": "https://www.homestyler.com/?utm_source=atelierai",
+    "rating": "4.6"
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "category": "Concept & Moodboard Ideation",
+    "pricing": "$10–$30/mo",
+    "bestFor": "Editorial-grade moodboards, millwork details & lighting atmosphere studies",
+    "affiliateProgram": "Traffic driver / Prompt pack upsell",
+    "url": "https://www.midjourney.com/?utm_source=atelierai",
+    "rating": "4.9"
+  },
+  {
+    "id": "reimaginehome",
+    "name": "ReimagineHome",
+    "category": "Virtual Staging & Renovation",
+    "pricing": "$14+/mo",
+    "bestFor": "Empty-room virtual staging and fast kitchen/bath finish swaps",
+    "affiliateProgram": "20% recurring affiliate commission",
+    "url": "https://www.reimaginehome.ai/?utm_source=atelierai",
+    "rating": "4.6"
+  },
+  {
+    "id": "krea-ai",
+    "name": "Krea AI",
+    "category": "Real-Time Render & Upscaling",
+    "pricing": "Freemium / $24/mo",
+    "bestFor": "Live SketchUp/Rhino viewport rendering and photorealistic texture upscaling",
+    "affiliateProgram": "Creator partner program",
+    "url": "https://www.krea.ai/?utm_source=atelierai",
+    "rating": "4.8"
+  }
+]

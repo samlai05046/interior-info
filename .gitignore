@@ -1,0 +1,5 @@
+# Never upload private API keys to GitHub
+.env
+.env.local
+.DS_Store
+Thumbs.db

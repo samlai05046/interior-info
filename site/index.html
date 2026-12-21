@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AtelierAI — Daily AI Workflows & Tools for Interior Designers</title>
+  <meta name="description" content="Studio-tested AI workflows, SketchUp-to-render pipelines, FF&E automation, and vetted AI tools curated by a working interior designer and updated daily by AI." />
+  <meta property="og:title" content="AtelierAI — Real AI Workflows for Interior Designers" />
+  <meta property="og:description" content="Copyable interior design AI prompts, SketchUp rendering workflows, and weekly digest curated by a practicing interior designer." />
+  <meta property="og:type" content="website" />
+  <link rel="alternate" type="application/rss+xml" title="AtelierAI Daily Workflows RSS" href="rss.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">A</span>
+        <span class="brand-name">AtelierAI</span>
+        <span class="brand-badge" data-i18n="badge">Designer-Curated</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#directory" data-i18n="navDirectory">Workflows</a>
+        <a href="#tools" data-i18n="navTools">AI Tools</a>
+        <a href="#newsletter" data-i18n="navNewsletter">Weekly Digest</a>
+        <a href="#sponsor" id="open-sponsor-nav" data-i18n="navSponsor">Sponsor</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh">繁中</button>
+        </div>
+        <a href="#newsletter" class="btn btn-primary btn-sm" data-i18n="navNewsletter">Weekly Digest</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <div class="eyebrow">
+              <span class="pulse-dot"></span>
+              <span data-i18n="heroEyebrow">Updated daily by Milo AI · Curated by a working Interior Designer</span>
+            </div>
+            <h1 data-i18n="heroTitle">Real AI Workflows for Interior Designers.</h1>
+            <p class="hero-sub" data-i18n="heroSub">No hype, no gimmicks. Discover studio-tested AI workflows for SketchUp-to-render, FF&amp;E sourcing, client proposals, and virtual staging — with copyable prompts.</p>
+            <form class="newsletter-form" id="newsletter-form">
+              <input
+                type="email"
+                id="newsletter-email"
+                class="newsletter-input"
+                required
+                data-i18n-placeholder="emailPlaceholder"
+                placeholder="Enter your studio email for The Spatial 5..."
+              />
+              <button type="submit" class="btn btn-accent" data-i18n="subscribeBtn">Join Free Weekly Digest</button>
+            </form>
+            <div class="form-hint" data-i18n="formHint">Every Monday morning · Top 5 interior design AI workflows · Unsubscribe anytime.</div>
+            <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
+          </div>
+
+          <aside class="hero-stats" aria-label="Directory stats">
+            <div class="stat-grid">
+              <div class="stat-box">
+                <div class="stat-num" id="stat-workflows">12</div>
+                <div class="stat-label" data-i18n="statWorkflows">Curated Workflows</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-num" id="stat-hours">3.8h</div>
+                <div class="stat-label" data-i18n="statHours">Avg. Hours Saved</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-num" id="stat-tools">6</div>
+                <div class="stat-label" data-i18n="statTools">Vetted AI Tools</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-num" id="stat-cadence">Daily</div>
+                <div class="stat-label" data-i18n="statCadence">Autopilot Updates</div>
+              </div>
+            </div>
+            <div class="milo-status">
+              <span class="pulse-dot" style="margin-top:6px;flex-shrink:0;"></span>
+              <div data-i18n="miloStatus" data-i18n-html="true">
+                <strong>Milo AI Autopilot:</strong> Scans Reddit, archviz &amp; design feeds daily, extracts repeatable workflows, builds SEO pages, and drafts Monday's newsletter.
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="directory">
+      <div class="sponsor-strip" id="sponsor-strip">
+        <div class="sponsor-left">
+          <span class="sponsor-pill" id="sponsor-badge">FEATURED PARTNER</span>
+          <div class="sponsor-text">
+            <strong id="sponsor-name">Your Brand Here — Reach Interior Designers</strong>
+            <span id="sponsor-headline">Put your interior design tool or material brand in front of working designers every week.</span>
+          </div>
+        </div>
+        <a href="#sponsor-modal" id="sponsor-cta" class="btn btn-accent btn-sm">Book a Weekly Slot ($250/wk)</a>
+      </div>
+
+      <div class="controls-panel">
+        <div class="controls-top">
+          <div class="search-wrap">
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              data-i18n-placeholder="searchPlaceholder"
+              placeholder="Search workflows, tools, styles (e.g. SketchUp, Japandi, kitchen, FF&E)..."
+            />
+          </div>
+          <select id="sort-select" class="select-control" aria-label="Sort workflows">
+            <option value="newest" data-i18n="sortNewest">Newest First</option>
+            <option value="popular" data-i18n="sortPopular">Most Upvoted</option>
+            <option value="time" data-i18n="sortTime">Most Time Saved</option>
+          </select>
+        </div>
+        <div class="category-pills" id="category-pills"></div>
+      </div>
+
+      <div class="results-meta">
+        <span id="results-count">Loading workflows...</span>
+        <a href="rss.xml" style="text-decoration:underline;">RSS Feed</a>
+      </div>
+
+      <div class="cases-grid" id="cases-grid"></div>
+    </section>
+
+    <section class="container section" id="tools">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" data-i18n="toolsHeading">Vetted AI Tool Stack for Interior Studios</h2>
+          <p class="section-desc" data-i18n="toolsSub">Tools actually used in residential &amp; hospitality design pipelines — transparent pricing and best-fit use cases.</p>
+        </div>
+      </div>
+      <div class="tools-grid" id="tools-grid"></div>
+    </section>
+
+    <section class="container section" id="newsletter">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" data-i18n="newsletterHeading">Inside The Spatial 5 Newsletter</h2>
+          <p class="section-desc" data-i18n="newsletterSub">See what subscribers get every Monday morning (auto-compiled by Milo, approved in 5 minutes).</p>
+        </div>
+      </div>
+      <div class="newsletter-preview">
+        <div>
+          <span class="issue-badge" id="issue-badge">Issue #01</span>
+          <h3 id="issue-subject" style="font-family:var(--font-serif);font-size:28px;margin:0 0 10px;line-height:1.15;"></h3>
+          <p id="issue-intro" style="color:var(--ink-muted);margin:0;"></p>
+          <ol class="issue-list" id="issue-highlights"></ol>
+        </div>
+        <div>
+          <div class="takeaway-box">
+            <strong data-i18n="designerTipTitle">Interior Designer's Field Note</strong>
+            <span id="issue-takeaway"></span>
+          </div>
+          <div style="margin-top:18px;padding:18px;background:var(--surface-soft);border-radius:12px;">
+            <strong style="display:block;margin-bottom:6px;">Want next Monday's issue?</strong>
+            <p style="margin:0 0 12px;font-size:13.5px;color:var(--ink-muted);">Join studio owners &amp; solo interior designers testing practical AI workflows every week.</p>
+            <a href="#" class="btn btn-primary btn-sm" onclick="document.getElementById('newsletter-email').focus();return false;">Subscribe Above ↑</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AtelierAI</strong> · Self-running Interior Design AI Directory powered by Milo &amp; Gemini API.
+      </div>
+      <div style="display:flex;gap:16px;">
+        <a href="sitemap.xml">Sitemap</a>
+        <a href="rss.xml">RSS</a>
+        <a href="#sponsor" onclick="openSponsorModal();return false;">Sponsor Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data/bundle.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

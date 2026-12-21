@@ -1,0 +1,78 @@
+name: Milo AI Daily Autopilot & Free Site Deploy
+
+on:
+  schedule:
+    # Runs automatically every morning at 08:00 UTC (16:00 HKT)
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Milo run mode (daily / weekly / build-seo)"
+        required: true
+        default: "daily"
+        type: choice
+        options:
+          - daily
+          - weekly
+          - build-seo
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "milo-pages"
+  cancel-in-progress: false
+
+jobs:
+  run-milo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Milo daily autopilot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'daily' }}"
+          node milo/milo.mjs "$MODE"
+          # Every Monday (day 1), also compile The Spatial 5 newsletter & cold-start social pack
+          if [ "$(date +%u)" = "1" ] && [ "$MODE" = "daily" ]; then
+            node milo/milo.mjs weekly
+          fi
+
+      - name: Commit Milo's updates
+        run: |
+          git config user.name "Milo AI Bot"
+          git config user.email "milo-bot@users.noreply.github.com"
+          git add site/ output/
+          if ! git diff --cached --quiet; then
+            git commit -m "Milo autopilot update ($(date +%Y-%m-%d))"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Upload site artifact for GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "site"
+
+  deploy-pages:
+    needs: run-milo
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy AtelierAI to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,20 @@
+{
+  "issueNumber": 1,
+  "date": "2026-12-21",
+  "subject": "The Spatial 5 #01: Turn SketchUp White Models into Editorial Renders in 90 Seconds",
+  "intro": "Welcome to The Spatial 5 — five practical, studio-tested AI workflows curated by a working interior designer. Zero hype, just repeatable systems that save real billable hours.",
+  "featuredSlug": "sketchup-white-model-to-editorial-render",
+  "highlights": [
+    "SketchUp white-model to photoreal render without losing millwork geometry",
+    "3-minute client material swap: oak vs. walnut cabinetry on site",
+    "Auto-generating structured FF&E procurement specs from a moodboard image",
+    "Virtual staging empty listings with consistent natural light direction",
+    "Turning messy client Pinterest boards into a cohesive Design Brief PDF"
+  ],
+  "designerTakeaway": "The designers winning with AI right now aren't replacing CAD or SketchUp — they're eliminating the 6-hour blank-page and preliminary rendering bottleneck before Schematic Design sign-off.",
+  "sponsor": {
+    "name": "Sponsor Slot Open",
+    "blurb": "Reach interior designers, architects & home stagers actively adopting AI tools. Book next Monday's issue.",
+    "cta": "Reserve This Slot"
+  }
+}
