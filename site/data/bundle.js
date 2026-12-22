@@ -1,6 +1,74 @@
 window.__ATELIER_BUNDLE__ = {
   "useCases": [
     {
+      "id": "uc-016",
+      "slug": "cohesive-stone-wood-fabric-material-board-generation-for-client-sign-off",
+      "title": "Cohesive Stone, Wood & Fabric Material Board Generation for Client Sign-Off",
+      "titleZh": "一鍵生成石材、木皮與布料協調的材質板以供客戶快速定案",
+      "category": "FF&E & Material Sourcing",
+      "difficulty": "Intermediate",
+      "timeSavedHours": 3,
+      "timeSavedLabel": "Saves 3 hrs / project",
+      "tools": [
+        "Midjourney",
+        "Canva",
+        "Photoshop Generative Fill"
+      ],
+      "styles": [
+        "Material Palette",
+        "FF&E",
+        "Client Presentation"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Generate a cohesive, tactile flat-lay material palette visualization before ordering physical samples. This allows clients to instantly visualize how warm walnut, honed travertine, and bouclé fabrics interact under specific lighting temperatures.",
+      "summaryZh": "在訂購實體樣品之前，先視覺化一組協調的材質平面配置板。這能讓客戶立即看見暖胡桃木、霧面 travertine 石材與圈絨布料在特定色溫燈光下的實際搭配效果。",
+      "steps": [
+        "Gather target finish color codes and texture keywords (e.g., brushed brass, Calacatta Borghini, smoked oak).",
+        "Run Midjourney prompt to generate a balanced top-down flat lay material board with accurate lighting shadows.",
+        "Use Photoshop Generative Fill to swap out individual textures if the client requests an alternative stone or wood tone.",
+        "Drop the final board into your digital client presentation deck alongside real supplier spec references."
+      ],
+      "prompt": "Top-down interior design flat lay material board, minimalist styling. Samples arranged neatly on a neutral linen background: honed Carrara marble tile swatch, brushed antique brass metal sample, warm smoked white oak veneer piece, and textured beige linen upholstery fabric. Soft natural daylight from the side, realistic subtle shadows, photorealistic, 8k resolution, architectural digest style --ar 4:3 --v 6.0",
+      "designerNote": "Always disclaimer to clients that digital material boards are for aesthetic direction only, and physical memo samples must be signed off in natural daylight.",
+      "designerNoteZh": "務必向客戶說明數位材質板僅供美學方向參考，實際的實體小樣仍需在自然光下做最後確認。",
+      "dateAdded": "2026-12-22",
+      "upvotes": 49
+    },
+    {
+      "id": "uc-015",
+      "slug": "ai-powered-instagram-pinterest-visual-carousel-production-for-interior-s",
+      "title": "AI-Powered Instagram & Pinterest Visual Carousel Production for Interior Studios",
+      "titleZh": "用 AI 快速生成室內設計工作室的 IG 與 Pinterest 視覺輪播貼文",
+      "category": "Client Proposals & Marketing",
+      "difficulty": "Beginner",
+      "timeSavedHours": 4,
+      "timeSavedLabel": "Saves 4 hrs / week",
+      "tools": [
+        "Canva",
+        "Midjourney",
+        "ChatGPT"
+      ],
+      "styles": [
+        "Social Media",
+        "Portfolio",
+        "Content Curation"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Transform raw project photos and 3D renders into high-engagement social media carousels without sacrificing your brand's editorial aesthetic. This workflow automates layout generation and storytelling captions tailored for design-savvy clients.",
+      "summaryZh": "將原始專案照片與 3D 渲染圖轉化為高互動率的社交通訊輪播貼文，同時維持工作室的高質感美學。此工作流程可自動化排版與針對設計客戶量身打造的文案敘事。",
+      "steps": [
+        "Export 4 to 6 key project angles (e.g., wide spatial view, millwork detail, material close-up, moodboard vignette).",
+        "Upload visuals into Canva's batch create tool or use pre-designed luxury editorial templates.",
+        "Use ChatGPT with your brand voice guidelines to draft 3 short, value-driven captions focusing on spatial challenges and design solutions.",
+        "Export directly to Pinterest and Instagram scheduler for automated weekly publishing."
+      ],
+      "prompt": "Act as an elite interior design brand strategist. Write 3 engaging Instagram carousel slides for a high-end residential project featuring custom fluted millwork and neutral travertine stone. Slide 1: Hook about maximizing natural light in small footprints. Slide 2: The design intervention (hidden storage & monolithic island). Slide 3: Material selection rationale (warm oak and tactile limewash). Tone: Sophisticated, insightful, insider-level. No generic AI fluff.",
+      "designerNote": "Keep typography consistent and use generous white space. High-end clients judge your branding standards by how your digital portfolio is presented.",
+      "designerNoteZh": "保持排版字體一致並留出充足的留白。高端客戶會透過你的數位作品集呈現方式來評判你的美學標準。",
+      "dateAdded": "2026-12-22",
+      "upvotes": 35
+    },
+    {
       "id": "uc-014",
       "slug": "ai-acoustic-panel-ceiling-baffle-layout-visualization-for-open-plan-offi",
       "title": "AI Acoustic Panel & Ceiling Baffle Layout Visualization for Open-Plan Offices",
