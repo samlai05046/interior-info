@@ -1,6 +1,40 @@
 window.__ATELIER_BUNDLE__ = {
   "useCases": [
     {
+      "id": "uc-017",
+      "slug": "fast-hospitality-lobby-boutique-hotel-concept-iterations-from-cad-elevat",
+      "title": "Fast Hospitality Lobby & Boutique Hotel Concept Iterations from CAD Elevations",
+      "titleZh": "利用 CAD 立面圖快速進行精品酒店大堂及商業空間概念迭代",
+      "category": "3D Rendering & Visualization",
+      "difficulty": "Pro",
+      "timeSavedHours": 6,
+      "timeSavedLabel": "Saves 6 hrs / project",
+      "tools": [
+        "AutoCAD",
+        "Midjourney",
+        "Magnific AI"
+      ],
+      "styles": [
+        "Boutique Hospitality",
+        "Japandi Commercial",
+        "Luxury Minimalist"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Transform 2D AutoCAD wall elevations and millwork details into photorealistic hospitality lobby concepts in minutes. Allows interior designers to test multiple material palettes and lighting moods before committing to expensive 3D rendering production.",
+      "summaryZh": "將 2D AutoCAD 牆面立面圖與木作細節在幾分鐘內轉化為逼真的精品酒店大堂概念。讓室內設計師在投入昂貴的 3D 渲染製作前，能先測試多種材質配色與燈光氛圍。",
+      "steps": [
+        "Export clean 2D vector elevations or PDF line drawings of your lobby millwork and feature walls from AutoCAD.",
+        "Upload the line drawing into Midjourney v6 along with your reference material moodboard and parameters.",
+        "Use image-to-image prompting with specific weighting to lock in your exact cabinetry proportions and ceiling heights.",
+        "Upscale and refine texture details using Magnific AI to ensure stone veining and brass finishes look crisp for client presentations."
+      ],
+      "prompt": "Interior architectural elevation, boutique hotel lobby reception desk, fluted walnut timber slatting, brushed antique brass metal trim, honed travertine stone flooring, warm recessed architectural lighting, architectural photography style, editorial interior design, photorealistic, 8k, --ar 16:9 --style raw --v 6.0",
+      "designerNote": "Always keep your dimension callouts and grid lines cropped out of the image input; AI works best when given pure geometry and texture references.",
+      "designerNoteZh": "輸入圖片時務必將尺寸標註和格線裁切掉；AI 在處理純幾何線條與材質參考時效果最好。",
+      "dateAdded": "2026-12-24",
+      "upvotes": 35
+    },
+    {
       "id": "uc-016",
       "slug": "cohesive-stone-wood-fabric-material-board-generation-for-client-sign-off",
       "title": "Cohesive Stone, Wood & Fabric Material Board Generation for Client Sign-Off",
