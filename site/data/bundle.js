@@ -1,6 +1,39 @@
 window.__ATELIER_BUNDLE__ = {
   "useCases": [
     {
+      "id": "uc-018",
+      "slug": "ai-assisted-kitchen-task-lighting-lumens-calculation-workflow",
+      "title": "AI-Assisted Kitchen Task Lighting & Lumens Calculation Workflow",
+      "titleZh": "AI 輔助廚房工作燈光與流明計算實戰工作流",
+      "category": "3D Rendering & Visualization",
+      "difficulty": "Intermediate",
+      "timeSavedHours": 4,
+      "timeSavedLabel": "Saves 4 hrs / project",
+      "tools": [
+        "Midjourney",
+        "Dialux AI",
+        "Canva"
+      ],
+      "styles": [
+        "Modern Minimalist",
+        "Warm Contemporary"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Streamline residential kitchen illumination planning by pairing AI mood renders with precise task lighting calculations to ensure compliance with ergonomic and color temperature standards.",
+      "summaryZh": "透過 AI 渲染氛圍圖與精準工作燈光計算的結合，簡化住宅廚房照明規劃，確保符合人體工學與色溫標準。",
+      "steps": [
+        "Export your kitchen elevation CAD drawing into a clean monochrome line rendering.",
+        "Input spatial dimensions and target task zones into the AI lighting calculator tool.",
+        "Generate multiple Kelvin temperature variations (2700K warm glow vs 4000K crisp task light) in Midjourney.",
+        "Compile the final lux levels and visual moodboards into your client specification packet."
+      ],
+      "prompt": "Architectural interior photograph of a modern minimalist kitchen island, under-cabinet LED strip lighting at 3000K, recessed ceiling spotlights casting warm directional beams, matte black cabinetry, Caesarstone countertops, photorealistic, 8k resolution, shot on 35mm lens --ar 16:9",
+      "designerNote": "Always verify your under-cabinet lumens against actual countertop reflectance values to prevent hot-spot glare on glossy stone surfaces.",
+      "designerNoteZh": "在石材表面進行配置時，務必對照檯面反光率核對流明數，以避免在拋光石材上產生眩光。",
+      "dateAdded": "2026-12-26",
+      "upvotes": 37
+    },
+    {
       "id": "uc-017",
       "slug": "fast-hospitality-lobby-boutique-hotel-concept-iterations-from-cad-elevat",
       "title": "Fast Hospitality Lobby & Boutique Hotel Concept Iterations from CAD Elevations",
