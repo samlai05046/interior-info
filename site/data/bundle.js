@@ -1,6 +1,72 @@
 window.__ATELIER_BUNDLE__ = {
   "useCases": [
     {
+      "id": "uc-020",
+      "slug": "custom-built-in-wardrobe-walk-in-closet-millwork-iterations",
+      "title": "Custom Built-in Wardrobe & Walk-in Closet Millwork Iterations",
+      "titleZh": "客製化衣櫃及更衣室木作細部快速迭代",
+      "category": "FF&E & Material Sourcing",
+      "difficulty": "Beginner",
+      "timeSavedHours": 3,
+      "timeSavedLabel": "Saves 3 hrs / project",
+      "tools": [
+        "Coohom",
+        "Canva"
+      ],
+      "styles": [
+        "Walk-in Closet",
+        "Millwork",
+        "Modern Luxury"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Instantly swap internal wardrobe finishes, glass door frames, and integrated lighting layouts during client walkthroughs to align on budget and aesthetic.",
+      "summaryZh": "在客戶審圖過程中即時切換衣櫃內部飾面、玻璃門框及嵌燈配置，迅速對齊預算與美學風格。",
+      "steps": [
+        "Input base walk-in closet dimensions into Coohom parametric modeling tool.",
+        "Apply walnut veneer, smoked glass, and brushed bronze hardware finishes.",
+        "Test LED shelf-edge lighting effects under different daylight and evening settings.",
+        "Export 4 key angle renderings into Canva for the client finish schedule."
+      ],
+      "prompt": "Luxury walk-in closet interior, dark walnut custom millwork, fluted glass wardrobe doors with integrated vertical LED strip lighting, neutral beige leather island dresser, architectural digest style --ar 4:3",
+      "designerNote": "Glass cabinet doors require accurate lighting simulation; always verify that internal shelf strips don't cast harsh shadows on folded textiles.",
+      "designerNoteZh": "玻璃衣櫃門需要精準的燈光模擬；務必確認層板燈帶不會在摺疊織物上投射出過於生硬的陰影。",
+      "dateAdded": "2026-12-27",
+      "upvotes": 50
+    },
+    {
+      "id": "uc-019",
+      "slug": "boutique-retail-facade-window-display-concept-generation",
+      "title": "Boutique Retail Facade & Window Display Concept Generation",
+      "titleZh": "精品零售店面及櫥窗陳列概念快速生成",
+      "category": "Concept & Moodboards",
+      "difficulty": "Intermediate",
+      "timeSavedHours": 4,
+      "timeSavedLabel": "Saves 4 hrs / project",
+      "tools": [
+        "Midjourney",
+        "Photoshop Generative Fill"
+      ],
+      "styles": [
+        "Retail Design",
+        "Commercial",
+        "Minimalist"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Generate high-end retail facade concepts and seasonal window displays directly from architectural line drawings to pitch commercial clients faster.",
+      "summaryZh": "直接從建築線圖快速生成高端零售店面概念及季節性櫥窗陳列，加速商業客戶提案流程。",
+      "steps": [
+        "Export CAD elevation of the storefront facade as a clean line drawing.",
+        "Upload image to Midjourney and use it as an image prompt (--iw 1.8).",
+        "Add stylistic parameters for materials like Terrazzo, brushed brass, and smart LED strip lighting.",
+        "Refine glass reflections and signage placement using Photoshop Generative Fill."
+      ],
+      "prompt": "Boutique high-end fashion retail storefront facade, minimalist fluted travertine stone cladding, frameless glass display window, warm 3000K recessed architectural lighting, luxury commercial interior design, photorealistic, 8k, architectural photography --ar 16:9 --v 6.0",
+      "designerNote": "Always lock in your exterior lighting color temperature (Kelvin) in the prompt to match local municipal zoning codes before showing the client.",
+      "designerNoteZh": "在提示詞中務必鎖定戶外燈光色溫（Kelvin），確保符合當地法規及商業招牌規範後再向客戶展示。",
+      "dateAdded": "2026-12-27",
+      "upvotes": 51
+    },
+    {
       "id": "uc-018",
       "slug": "ai-assisted-kitchen-task-lighting-lumens-calculation-workflow",
       "title": "AI-Assisted Kitchen Task Lighting & Lumens Calculation Workflow",
