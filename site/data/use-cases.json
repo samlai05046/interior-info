@@ -1,5 +1,73 @@
 [
   {
+    "id": "uc-022",
+    "slug": "rapid-biophilic-interior-indoor-planter-placement-studies",
+    "title": "Rapid Biophilic Interior & Indoor Planter Placement Studies",
+    "titleZh": "室內植栽配置與仿生綠化快速構想研究",
+    "category": "Concept & Moodboard",
+    "difficulty": "Intermediate",
+    "timeSavedHours": 3,
+    "timeSavedLabel": "Saves 3 hrs / project",
+    "tools": [
+      "Midjourney",
+      "SketchUp",
+      "Photoshop Generative Fill"
+    ],
+    "styles": [
+      "Biophilic Design",
+      "Commercial Workplace",
+      "Residential Living"
+    ],
+    "source": "Curated from Studio Workflow Research",
+    "summary": "Instantly test different biophilic configurations, living green walls, and architectural indoor planter layouts within a 3D interior render. Perfect for convincing commercial clients of wellness-driven spatial upgrades without manually sourcing 3D plant models.",
+    "summaryZh": "在 3D 室內透視圖中即時測試不同的仿生綠化配置、植生牆與室內盆栽佈局。非常適合說服商業空間業主進行注重身心健康的空間升級，省去手動尋找 3D 植栽模型的繁複時間。",
+    "steps": [
+      "Export a clean, clay-render or base perspective view of your interior space from SketchUp or Revit.",
+      "Open Midjourney and upload the base image with an aspect ratio matching your presentation deck.",
+      "Apply the biophilic design prompt specifying plant species (e.g., Ficus lyrata, Monstera deliciosa, trailing pothos) and architectural integration zones (ceiling baffles, column wraps, stair landings).",
+      "Inpaint minor adjustments in Photoshop to match local lighting conditions and HVAC clearance heights."
+    ],
+    "prompt": "Interior architectural photograph of a modern open-plan workspace, integrating biophilic design elements seamlessly. Large statement indoor trees in concrete cylindrical planters, cascading green pothos from upper millwork ledges, subtle vertical moss wall paneling on structural columns. Warm 3000K recessed architectural lighting, natural daylight streaming through full-height glass, photorealistic, architectural digest style, interior design render --ar 16:9 --v 6.0",
+    "designerNote": "Specify real horticultural species that match your project's interior lighting conditions (e.g., low-light snake plants vs. high-light olive trees) so your client doesn't ask for plants that will die in 2 weeks.",
+    "designerNoteZh": "指定的植物品種應符合案場的實際採光條件（例如耐陰的虎尾蘭或需強光的橄欖樹），避免客戶要求兩週內就會枯萎的植物。",
+    "dateAdded": "2026-12-28",
+    "upvotes": 31
+  },
+  {
+    "id": "uc-021",
+    "slug": "automating-renovation-site-visit-punch-lists-contractor-follow-up-emails",
+    "title": "Automating Renovation Site-Visit Punch Lists & Contractor Follow-Up Emails",
+    "titleZh": "自動化裝修現場驗收清單與統包工程師後續追蹤郵件",
+    "category": "Client Proposals & Marketing",
+    "difficulty": "Beginner",
+    "timeSavedHours": 4,
+    "timeSavedLabel": "Saves 4 hrs / project",
+    "tools": [
+      "ChatGPT",
+      "Otter.ai",
+      "WhatsApp Voice Notes"
+    ],
+    "styles": [
+      "Site Supervision",
+      "Contractor Coordination",
+      "Defect Management"
+    ],
+    "source": "Curated from Studio Workflow Research",
+    "summary": "Turn raw, rambling site-visit voice notes and rough photo captions into a structured, professional defect punch list and contractor action email. Eliminates hours of post-site admin and prevents costly on-site miscommunications with trades.",
+    "summaryZh": "將凌亂雜散的工地語音備忘錄與照片說明，轉化為結構清晰、專業的瑕疵驗收清單及統包工程師交辦信件。省去數小時的場勘後行政作業，並避免與工班溝通不良導致的昂貴失誤。",
+    "steps": [
+      "Walk the job site and record a continuous voice note detailing defects (e.g., 'Master bath tile lip at shower curb, touch up millwork scribe in pantry, adjust HVAC diffuser louver angle').",
+      "Upload the audio transcript or raw text notes into ChatGPT along with your studio template.",
+      "Run the prompt to automatically categorize items by trade (Plumbing, Millwork, Electrical, Drywall) with urgency ratings.",
+      "Review the generated contractor email, attach corresponding site photos, and send directly from your iPad or phone on the drive back to the studio."
+    ],
+    "prompt": "Act as a senior interior project manager. Review these raw site-visit voice notes and generate: 1) A structured deficiency punch list categorized by trade (Millwork, Tile, MEP, Paint) with clear location tags and priority levels (Urgent, Standard). 2) A polite, firm follow-up email addressed to the general contractor requesting rectification within 5 working days, written in professional architectural correspondence tone.",
+    "designerNote": "Always keep your voice notes spatial and trade-specific. Instead of saying 'fix that corner,' dictate 'Master Bed North wall, 300mm left of window mullion: flush out drywall patch prior to wallpaper hanging.'",
+    "designerNoteZh": "口述筆記時務必具體點出空間與工種。與其說「修一下那個角落」，不如說「主臥北牆，窗框左側 300mm：貼壁紙前需先將乾牆補土打磨平整」。",
+    "dateAdded": "2026-12-28",
+    "upvotes": 52
+  },
+  {
     "id": "uc-020",
     "slug": "custom-built-in-wardrobe-walk-in-closet-millwork-iterations",
     "title": "Custom Built-in Wardrobe & Walk-in Closet Millwork Iterations",

@@ -5,6 +5,20 @@
     <link>https://samlai05046.github.io/interior-info/</link>
     <description>Daily AI workflows and tools curated by a working interior designer.</description>
     <item>
+      <title>Rapid Biophilic Interior &amp; Indoor Planter Placement Studies</title>
+      <link>https://samlai05046.github.io/interior-info/cases/rapid-biophilic-interior-indoor-planter-placement-studies.html</link>
+      <guid>https://samlai05046.github.io/interior-info/cases/rapid-biophilic-interior-indoor-planter-placement-studies.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Instantly test different biophilic configurations, living green walls, and architectural indoor planter layouts within a 3D interior render. Perfect for convincing commercial clients of wellness-driven spatial upgrades without manually sourcing 3D plant models.</description>
+    </item>
+    <item>
+      <title>Automating Renovation Site-Visit Punch Lists &amp; Contractor Follow-Up Emails</title>
+      <link>https://samlai05046.github.io/interior-info/cases/automating-renovation-site-visit-punch-lists-contractor-follow-up-emails.html</link>
+      <guid>https://samlai05046.github.io/interior-info/cases/automating-renovation-site-visit-punch-lists-contractor-follow-up-emails.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Turn raw, rambling site-visit voice notes and rough photo captions into a structured, professional defect punch list and contractor action email. Eliminates hours of post-site admin and prevents costly on-site miscommunications with trades.</description>
+    </item>
+    <item>
       <title>Custom Built-in Wardrobe &amp; Walk-in Closet Millwork Iterations</title>
       <link>https://samlai05046.github.io/interior-info/cases/custom-built-in-wardrobe-walk-in-closet-millwork-iterations.html</link>
       <guid>https://samlai05046.github.io/interior-info/cases/custom-built-in-wardrobe-walk-in-closet-millwork-iterations.html</guid>
@@ -129,20 +143,6 @@
       <guid>https://samlai05046.github.io/interior-info/cases/client-scope-proposal-email-automation.html</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <description>Scope creep kills solo interior design studio profit. Feed your raw consultation notes into Gemini using a structured studio template to generate a polished proposal with clear phase deliverables, revision caps, and exclusions.</description>
-    </item>
-    <item>
-      <title>Rapid Spatial Zoning &amp; Multi-Use Small Apartment Layout Brainstorming</title>
-      <link>https://samlai05046.github.io/interior-info/cases/small-apartment-layout-options-brainstorm.html</link>
-      <guid>https://samlai05046.github.io/interior-info/cases/small-apartment-layout-options-brainstorm.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Compact 350–600 sq ft urban apartments demand clever dual-purpose zones (WFH desk + dining, hidden storage walls). Use Gemini to stress-test 3 distinct zoning concepts against plumbing walls and window orientation before blocking them out in Coohom.</description>
-    </item>
-    <item>
-      <title>Turn One Finished Project into 15 Pinterest Pins &amp; SEO Blog Posts</title>
-      <link>https://samlai05046.github.io/interior-info/cases/pinterest-seo-content-engine-for-studios.html</link>
-      <guid>https://samlai05046.github.io/interior-info/cases/pinterest-seo-content-engine-for-studios.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Interior designers sit on goldmines of project renders and site photos that never get marketed. Feed 1 project summary + room details into Gemini to generate 15 search-optimized Pinterest Pin titles, descriptions, alt-text, and a long-tail SEO case study outline.</description>
     </item>
   </channel>
 </rss>
