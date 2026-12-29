@@ -5,6 +5,20 @@
     <link>https://samlai05046.github.io/interior-info/</link>
     <description>Daily AI workflows and tools curated by a working interior designer.</description>
     <item>
+      <title>Bespoke Staircase Balustrade &amp; Handrail Detail Generation</title>
+      <link>https://samlai05046.github.io/interior-info/cases/bespoke-staircase-balustrade-handrail-detail-generation.html</link>
+      <guid>https://samlai05046.github.io/interior-info/cases/bespoke-staircase-balustrade-handrail-detail-generation.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Transform basic massing models of staircases into exquisite detail studies featuring glass, metal profiles, or cantilevered timber treads. Essential for communicating complex custom millwork and metalwork junctions to fabricators.</description>
+    </item>
+    <item>
+      <title>Custom Window Treatment &amp; Drapery Opacity Studies with AI</title>
+      <link>https://samlai05046.github.io/interior-info/cases/custom-window-treatment-drapery-opacity-studies-with-ai.html</link>
+      <guid>https://samlai05046.github.io/interior-info/cases/custom-window-treatment-drapery-opacity-studies-with-ai.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Quickly visualize how sheer, blackout, or motorized roller shades filter natural light at different times of day before final fabric selection. Saves hours of manual rendering adjustments for client window treatment sign-offs.</description>
+    </item>
+    <item>
       <title>Rapid Biophilic Interior &amp; Indoor Planter Placement Studies</title>
       <link>https://samlai05046.github.io/interior-info/cases/rapid-biophilic-interior-indoor-planter-placement-studies.html</link>
       <guid>https://samlai05046.github.io/interior-info/cases/rapid-biophilic-interior-indoor-planter-placement-studies.html</guid>
@@ -129,20 +143,6 @@
       <guid>https://samlai05046.github.io/interior-info/cases/sketch-ipad-procreate-to-rendered-concept.html</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>If you think fastest with an Apple Pencil, sketch your rough perspective in Procreate or Morpholio Trace, drop it into Vizcom or Krea AI, and watch your linework turn into lit materiality in real time without modeling a single polygon.</description>
-    </item>
-    <item>
-      <title>Day-to-Night Lighting &amp; Kelvin Temperature Study from One Render</title>
-      <link>https://samlai05046.github.io/interior-info/cases/ai-lighting-mood-day-to-night-study.html</link>
-      <guid>https://samlai05046.github.io/interior-info/cases/ai-lighting-mood-day-to-night-study.html</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Clients rarely visualize how dramatic layered architectural lighting feels after sunset. Take your finished daytime render and generate a realistic evening 2700K cove, pendant, and accent lighting scenario to sell your lighting package.</description>
-    </item>
-    <item>
-      <title>Generate Tailored Interior Design Proposals &amp; Scope Boundaries in 5 Minutes</title>
-      <link>https://samlai05046.github.io/interior-info/cases/client-scope-proposal-email-automation.html</link>
-      <guid>https://samlai05046.github.io/interior-info/cases/client-scope-proposal-email-automation.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Scope creep kills solo interior design studio profit. Feed your raw consultation notes into Gemini using a structured studio template to generate a polished proposal with clear phase deliverables, revision caps, and exclusions.</description>
     </item>
   </channel>
 </rss>

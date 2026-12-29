@@ -1,6 +1,73 @@
 window.__ATELIER_BUNDLE__ = {
   "useCases": [
     {
+      "id": "uc-024",
+      "slug": "bespoke-staircase-balustrade-handrail-detail-generation",
+      "title": "Bespoke Staircase Balustrade & Handrail Detail Generation",
+      "titleZh": "訂製樓梯扶手與欄杆細節 AI 概念生成",
+      "category": "3D Rendering & Visualization",
+      "difficulty": "Pro",
+      "timeSavedHours": 4,
+      "timeSavedLabel": "Saves 4 hrs / project",
+      "tools": [
+        "SketchUp",
+        "ComfyUI",
+        "Stable Diffusion"
+      ],
+      "styles": [
+        "Modern Minimalist",
+        "Industrial",
+        "Luxury Contemporary"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Transform basic massing models of staircases into exquisite detail studies featuring glass, metal profiles, or cantilevered timber treads. Essential for communicating complex custom millwork and metalwork junctions to fabricators.",
+      "summaryZh": "將樓梯的基礎量體模型轉化為精緻的細部設計圖，展現玻璃、金屬邊框或懸臂木踏階。有助於向工班與金屬加工廠溝通複雜的訂製木作與鐵件接合處。",
+      "steps": [
+        "Export a clean line drawing or clay render of the staircase focus area from SketchUp or Revit.",
+        "Set up a ControlNet depth map in ComfyUI to lock in the exact riser, tread, and stringer geometry.",
+        "Apply material prompts for blackened steel, brushed brass, or frameless tempered glass balustrades.",
+        "Generate multiple iterations of handrail LED integration and mounting details for client review."
+      ],
+      "prompt": "Architectural detail shot of a modern floating staircase, solid white oak treads, minimalist matte black steel stringer, frameless glass balustrade with concealed LED handrail lighting, architectural lighting design, high-end interior architecture, photorealistic, 8k",
+      "designerNote": "Staircase details require precision. Always use a depth-controlled AI pipeline so the structural geometry remains buildable while you experiment with aesthetic finishes.",
+      "designerNoteZh": "樓梯細節要求精準。務必使用具有深度控制的 AI 流程，確保結構幾何維持可施工性，同時讓你能自由探索美學材質。",
+      "dateAdded": "2026-12-29",
+      "upvotes": 52
+    },
+    {
+      "id": "uc-023",
+      "slug": "custom-window-treatment-drapery-opacity-studies-with-ai",
+      "title": "Custom Window Treatment & Drapery Opacity Studies with AI",
+      "titleZh": "用 AI 快速製作訂製窗簾與透光度效果模擬",
+      "category": "Concept & Moodboards",
+      "difficulty": "Intermediate",
+      "timeSavedHours": 3,
+      "timeSavedLabel": "Saves 3 hrs / project",
+      "tools": [
+        "Midjourney",
+        "Photoshop Generative Fill"
+      ],
+      "styles": [
+        "Contemporary",
+        "Japandi",
+        "Minimalist"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Quickly visualize how sheer, blackout, or motorized roller shades filter natural light at different times of day before final fabric selection. Saves hours of manual rendering adjustments for client window treatment sign-offs.",
+      "summaryZh": "在確認最終布料前，快速模擬紗簾、遮光簾或電動捲簾在不同時段的自然採光效果。省去手動渲染窗戶透光細節的時間，加速客戶對窗飾方案的確認。",
+      "steps": [
+        "Export your 3D model view focusing on the window elevation without drapery.",
+        "Input your base render into Midjourney along with your window treatment style parameters.",
+        "Use Photoshop Generative Fill to adjust fabric fullness, pleat style, and header details (e.g., S-fold vs. pinch pleat).",
+        "Layer in daylight temperature adjustments to show clients morning soft light vs. afternoon glare reduction."
+      ],
+      "prompt": "Interior design visualization of a living room window wall featuring custom floor-to-ceiling wave-fold sheer linen drapery, soft morning sunlight filtering through translucent fabric, natural wood flooring, architectural detail, photorealistic architectural photography, 8k resolution, --ar 4:3 --v 6.0",
+      "designerNote": "Clients always struggle to visualize the opacity of sheers versus blackout linings. Showing both side-by-side eliminates endless revision cycles on drapery hardware and fabric samples.",
+      "designerNoteZh": "業主通常很難想像透光紗與遮光布的實際效果。並排展示這兩種效果，能省去無止境修改窗簾五金與布料樣品的困擾。",
+      "dateAdded": "2026-12-29",
+      "upvotes": 26
+    },
+    {
       "id": "uc-022",
       "slug": "rapid-biophilic-interior-indoor-planter-placement-studies",
       "title": "Rapid Biophilic Interior & Indoor Planter Placement Studies",
