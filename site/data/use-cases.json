@@ -1,5 +1,73 @@
 [
   {
+    "id": "uc-026",
+    "slug": "rapid-biophilic-indoor-planter-greenery-placement-studies",
+    "title": "Rapid Biophilic Indoor Planter & Greenery Placement Studies",
+    "titleZh": "商業空間室內植栽與生機綠化配置快速方案研究",
+    "category": "Concept & Moodboards",
+    "difficulty": "Beginner",
+    "timeSavedHours": 2,
+    "timeSavedLabel": "Saves 2 hrs / project",
+    "tools": [
+      "Spacely AI",
+      "Photoshop Generative Fill",
+      "Midjourney"
+    ],
+    "styles": [
+      "Biophilic Modern",
+      "Commercial Sustainable",
+      "Urban Jungle"
+    ],
+    "source": "Studio Workflow Research",
+    "summary": "Quickly visualize large-scale indoor planters, moss walls, and hanging greenery in commercial open-plan spaces to help clients immediately grasp biophilic design concepts during early schematic design phases.",
+    "summaryZh": "在商業開放空間中快速視覺化大型室內植栽、苔蘚牆與垂吊綠化，協助業主在前期方案設計階段迅速理解綠意設計概念。",
+    "steps": [
+      "Import your base 3D render or empty commercial space photo into the AI tool.",
+      "Use regional selection brushes to target awkward corners, column surrounds, and reception partition walls.",
+      "Prompt for specific botanical varieties suited to indoor low-light or atrium conditions (e.g., Ficus lyrata, Monstera deliciosa, hanging Epipremnum).",
+      "Export the variation options into your client moodboard deck to support sustainable design narratives."
+    ],
+    "prompt": "Commercial office reception area featuring biophilic design, large terracotta planters with mature Ficus lyrata trees, integrated green moss wall paneling, natural daylight, high-end architectural interior photography, photorealistic --ar 16:9",
+    "designerNote": "When presenting biophilic studies to commercial clients, emphasize maintenance practicality. Use AI to suggest realistic planter materials like matte concrete or brushed bronze that match your FF&E palette.",
+    "designerNoteZh": "向商業業主提案植栽方案時，應強調維護實用性。利用 AI 建議符合材質表的美觀盆器，如霧面混凝土或古銅金屬。",
+    "dateAdded": "2026-12-31",
+    "upvotes": 49
+  },
+  {
+    "id": "uc-025",
+    "slug": "ai-assisted-kitchen-lighting-fixture-spec-lumens-planning",
+    "title": "AI-Assisted Kitchen Lighting Fixture Spec & Lumens Planning",
+    "titleZh": "AI 輔助住宅廚房燈具規格配置與流明計算工作流程",
+    "category": "FF&E & Material Sourcing",
+    "difficulty": "Intermediate",
+    "timeSavedHours": 3,
+    "timeSavedLabel": "Saves 3 hrs / project",
+    "tools": [
+      "Midjourney v6",
+      "Relight AI",
+      "Dialux / Canva"
+    ],
+    "styles": [
+      "Modern Minimalist",
+      "Warm Transitional",
+      "Contemporary Kitchen"
+    ],
+    "source": "Studio Workflow Research",
+    "summary": "Streamline residential kitchen lighting specifications by using AI to map task lighting layers, Kelvin temperatures, and fixture placements directly onto architectural ceiling plans before final electrical sign-off.",
+    "summaryZh": "透過 AI 將工作燈光層次、色溫設定與燈具位置直接對應至天花板圖說，在最終水電定案前加速住宅廚房燈具規格規劃。",
+    "steps": [
+      "Export your RCP (Reflected Ceiling Plan) and kitchen elevation drawings as a clean black-and-white PDF.",
+      "Upload the base layout to Midjourney with your desired kitchen style and lighting temperature constraints.",
+      "Run specialized lighting prompts to generate under-cabinet LED strip placements, recessed downlight grids, and pendant accent positions.",
+      "Cross-reference the AI visual output with your electrical engineer's lumens calculation schedule and compile into the client spec deck."
+    ],
+    "prompt": "Photorealistic interior kitchen elevation, architectural lighting study, layered illumination showing 3000K warm under-cabinet LED task lighting, 2700K recessed adjustable gimbal downlights, and 3500K brass pendant lights over island, clean spatial depth, photoreal architectural rendering style, --ar 16:9 --v 6.0",
+    "designerNote": "Always lock your Kelvin temperature ranges in the prompt. Clients often confuse 4000K commercial cool white with residential warmth; specifying 2700K-3000K in your AI visualization prevents costly on-site lighting fixture swaps.",
+    "designerNoteZh": "務必在提示詞中鎖定色溫範圍。業主常將 4000K 商用白光與住宅溫馨感混淆，在 AI 渲染中明確指定 2700K 至 3000K 可避免現場燈具返工。",
+    "dateAdded": "2026-12-31",
+    "upvotes": 46
+  },
+  {
     "id": "uc-024",
     "slug": "bespoke-staircase-balustrade-handrail-detail-generation",
     "title": "Bespoke Staircase Balustrade & Handrail Detail Generation",

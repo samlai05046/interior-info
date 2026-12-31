@@ -5,6 +5,20 @@
     <link>https://samlai05046.github.io/interior-info/</link>
     <description>Daily AI workflows and tools curated by a working interior designer.</description>
     <item>
+      <title>Rapid Biophilic Indoor Planter &amp; Greenery Placement Studies</title>
+      <link>https://samlai05046.github.io/interior-info/cases/rapid-biophilic-indoor-planter-greenery-placement-studies.html</link>
+      <guid>https://samlai05046.github.io/interior-info/cases/rapid-biophilic-indoor-planter-greenery-placement-studies.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Quickly visualize large-scale indoor planters, moss walls, and hanging greenery in commercial open-plan spaces to help clients immediately grasp biophilic design concepts during early schematic design phases.</description>
+    </item>
+    <item>
+      <title>AI-Assisted Kitchen Lighting Fixture Spec &amp; Lumens Planning</title>
+      <link>https://samlai05046.github.io/interior-info/cases/ai-assisted-kitchen-lighting-fixture-spec-lumens-planning.html</link>
+      <guid>https://samlai05046.github.io/interior-info/cases/ai-assisted-kitchen-lighting-fixture-spec-lumens-planning.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Streamline residential kitchen lighting specifications by using AI to map task lighting layers, Kelvin temperatures, and fixture placements directly onto architectural ceiling plans before final electrical sign-off.</description>
+    </item>
+    <item>
       <title>Bespoke Staircase Balustrade &amp; Handrail Detail Generation</title>
       <link>https://samlai05046.github.io/interior-info/cases/bespoke-staircase-balustrade-handrail-detail-generation.html</link>
       <guid>https://samlai05046.github.io/interior-info/cases/bespoke-staircase-balustrade-handrail-detail-generation.html</guid>
@@ -129,20 +143,6 @@
       <guid>https://samlai05046.github.io/interior-info/cases/midjourney-bespoke-millwork-detail-study.html</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>When designing custom built-ins, curved plaster niches, or reception joinery, use Midjourney&apos;s Style Reference (--sref) to explore 12 cohesive architectural millwork details before spending hours drafting elevations in CAD.</description>
-    </item>
-    <item>
-      <title>Photoreal Virtual Staging for Empty Properties with Locked Window Light</title>
-      <link>https://samlai05046.github.io/interior-info/cases/empty-apartment-virtual-staging-consistent-light.html</link>
-      <guid>https://samlai05046.github.io/interior-info/cases/empty-apartment-virtual-staging-consistent-light.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Turn empty developer units or outdated listings into staged editorial spaces while preserving real floorboards, radiator placements, and exact window daylight direction so images look believable rather than pasted-on.</description>
-    </item>
-    <item>
-      <title>iPad Hand-Sketch to Photorealistic Client Render with Vizcom &amp; Krea</title>
-      <link>https://samlai05046.github.io/interior-info/cases/sketch-ipad-procreate-to-rendered-concept.html</link>
-      <guid>https://samlai05046.github.io/interior-info/cases/sketch-ipad-procreate-to-rendered-concept.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>If you think fastest with an Apple Pencil, sketch your rough perspective in Procreate or Morpholio Trace, drop it into Vizcom or Krea AI, and watch your linework turn into lit materiality in real time without modeling a single polygon.</description>
     </item>
   </channel>
 </rss>
