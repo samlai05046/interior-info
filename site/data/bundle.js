@@ -1,6 +1,74 @@
 window.__ATELIER_BUNDLE__ = {
   "useCases": [
     {
+      "id": "uc-028",
+      "slug": "automating-millwork-hardware-fixture-schedule-tagging-via-ai",
+      "title": "Automating Millwork Hardware & Fixture Schedule Tagging via AI",
+      "titleZh": "透過 AI 自動化產出訂製木作五金與燈具規格對照表",
+      "category": "Client Proposals & Marketing",
+      "difficulty": "Pro",
+      "timeSavedHours": 5,
+      "timeSavedLabel": "Saves 5 hrs / project",
+      "tools": [
+        "ChatGPT Pro",
+        "Notion",
+        "Excel"
+      ],
+      "styles": [
+        "Minimalist",
+        "Japandi",
+        "Luxury Residential"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Streamline the tedious process of cross-referencing architectural elevations with hardware finish schedules. Instantly parse design descriptions into structured procurement tables with correct SKU categories, Kelvin temperatures, and finish codes.",
+      "summaryZh": "簡化將立面圖與五金及燈具規格表進行交叉比對的繁瑣流程。將設計描述即時解析為結構化的採購表格，包含正確的 SKU 類別、色溫及表面處理代碼。",
+      "steps": [
+        "Export your interior elevation notes and millwork fixture annotations as a text or PDF file from AutoCAD/Revit.",
+        "Feed the document into a custom GPT trained on your studio's preferred FF&E formatting and supplier database.",
+        "Command the AI to extract all concealed hinges, pull handles, LED channel profiles, and switches into a standardized schedule format.",
+        "Review the generated table for finish code consistency (e.g., Brushed Aged Brass vs. Satin Lacquered Brass) before issuing to contractors."
+      ],
+      "prompt": "Act as a senior interior procurement manager. Extract all architectural hardware, concealed hinges, recessed LED strip channels, and cabinet pulls from the attached elevation text. Output a clean Markdown table with columns: Item No., Location, Description, Finish/Kelvin, Recommended Supplier SKU, and Lead Time.",
+      "designerNote": "Double-check the AI's output against manufacturer finish code standards—hardware abbreviations like 'AB' can sometimes confuse generic language models between Antique Bronze and Aged Brass.",
+      "designerNoteZh": "請務必對照製造商的表面處理代碼標準來檢查 AI 的輸出結果——諸如「AB」這類五金縮寫有時會讓通用語言模型混淆古銅色（Antique Bronze）與仿舊黃銅（Aged Brass）。",
+      "dateAdded": "2027-01-01",
+      "upvotes": 29
+    },
+    {
+      "id": "uc-027",
+      "slug": "ai-custom-rug-textile-pattern-scaling-for-large-open-plan-living",
+      "title": "AI Custom Rug & Textile Pattern Scaling for Large Open-Plan Living",
+      "titleZh": "運用 AI 進行大坪數開放式空間之訂製地毯與織品圖騰比例調整",
+      "category": "FF&E & Material Sourcing",
+      "difficulty": "Intermediate",
+      "timeSavedHours": 4,
+      "timeSavedLabel": "Saves 4 hrs / project",
+      "tools": [
+        "Midjourney",
+        "Photoshop AI",
+        "Canva"
+      ],
+      "styles": [
+        "Modern Organic",
+        "Contemporary",
+        "Maximalism"
+      ],
+      "source": "Studio Workflow Research",
+      "summary": "Quickly scale and repeat intricate geometric or organic rug patterns to fit oversized open-plan living rooms without pixelation or proportion distortion. Generate seamless texture maps ready for 3D furniture models and client presentations.",
+      "summaryZh": "快速縮放並重複複雜的幾何或有機地毯圖騰，以完美契合大型開放式客廳，無須擔心畫素失真或比例失調。產出適用於 3D 家具模型與客戶簡報的無縫材質貼圖。",
+      "steps": [
+        "Export your 3D floor plan layout with the seating group positioned to calculate exact rug dimensions (e.g., 300x400cm).",
+        "Input your base motif and scale parameters into Midjourney using precise textile terminology (bouclé, high-low pile, asymmetric border).",
+        "Use Photoshop AI Generative Expand to tile and adjust the pattern seamlessly across custom rectangular or organic curved boundaries.",
+        "Import the final high-res texture map back into your rendering engine to present realistic pile depth and shadow play to the client."
+      ],
+      "prompt": "Top-down flat lay view of a bespoke custom wool and silk area rug, abstract organic line art pattern, warm travertine and greige color palette, rich high-low textured pile, architectural floor sample photography, studio lighting, photorealistic material study --ar 4:3 --v 6.0",
+      "designerNote": "Always specify 'high-low textured pile' in your prompt when presenting rugs to clients; it immediately communicates tactile luxury and justifies custom millwork or rug pricing.",
+      "designerNoteZh": "向客戶提案地毯時，務必在提示詞中指定「高低織法絨毛（high-low textured pile）」；這能直接傳達觸覺奢華感，並合理化訂製地毯的預算。",
+      "dateAdded": "2027-01-01",
+      "upvotes": 48
+    },
+    {
       "id": "uc-026",
       "slug": "rapid-biophilic-indoor-planter-greenery-placement-studies",
       "title": "Rapid Biophilic Indoor Planter & Greenery Placement Studies",
