@@ -5,6 +5,20 @@
     <link>https://samlai05046.github.io/interior-info/</link>
     <description>Daily AI workflows and tools curated by a working interior designer.</description>
     <item>
+      <title>Bespoke Architectural Hardware &amp; Pull Finish Iteration Workflow</title>
+      <link>https://samlai05046.github.io/interior-info/cases/bespoke-architectural-hardware-pull-finish-iteration-workflow.html</link>
+      <guid>https://samlai05046.github.io/interior-info/cases/bespoke-architectural-hardware-pull-finish-iteration-workflow.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Rapidly visualize how different architectural hardware finishes (aged brass, unlacquered bronze, matte black, or brushed nickel) interact with custom stained oak and fluted cabinetry. Eliminate endless sample ordering by generating accurate material finish pairings for client moodboards.</description>
+    </item>
+    <item>
+      <title>AI-Assisted HVAC &amp; Linear Diffuser Integration in Ceiling Plans</title>
+      <link>https://samlai05046.github.io/interior-info/cases/ai-assisted-hvac-linear-diffuser-integration-in-ceiling-plans.html</link>
+      <guid>https://samlai05046.github.io/interior-info/cases/ai-assisted-hvac-linear-diffuser-integration-in-ceiling-plans.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Streamline the complex coordination between custom millwork ceilings and mechanical HVAC linear diffusers using AI visual validation. Quickly test shadow gaps and slot diffuser alignments before issuing coordinated MEP drawings to consultants.</description>
+    </item>
+    <item>
       <title>Automating Millwork Hardware &amp; Fixture Schedule Tagging via AI</title>
       <link>https://samlai05046.github.io/interior-info/cases/automating-millwork-hardware-fixture-schedule-tagging-via-ai.html</link>
       <guid>https://samlai05046.github.io/interior-info/cases/automating-millwork-hardware-fixture-schedule-tagging-via-ai.html</guid>
@@ -129,20 +143,6 @@
       <guid>https://samlai05046.github.io/interior-info/cases/client-pinterest-board-to-design-brief.html</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description>Clients often send 40 contradictory inspiration photos (half farmhouse, half ultra-modern). Feed 8–12 of their pinned images into Gemini to extract recurring material patterns, hidden contradictions, a unified color palette, and clarifying kickoff questions.</description>
-    </item>
-    <item>
-      <title>3-Minute Kitchen Finish &amp; Countertop Swap During Client Reviews</title>
-      <link>https://samlai05046.github.io/interior-info/cases/live-material-finish-swap-site-meeting.html</link>
-      <guid>https://samlai05046.github.io/interior-info/cases/live-material-finish-swap-site-meeting.html</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Instead of going back to re-render an entire kitchen whenever a client asks &apos;What if the lower cabinets were sage green with unlacquered brass pulls?&apos;, mask only the cabinetry and backsplash to preview 3 finish combos in minutes.</description>
-    </item>
-    <item>
-      <title>Auto-Draft an FF&amp;E Spec Schedule &amp; Sourcing Checklist from a Concept Image</title>
-      <link>https://samlai05046.github.io/interior-info/cases/moodboard-to-ffe-spec-schedule.html</link>
-      <guid>https://samlai05046.github.io/interior-info/cases/moodboard-to-ffe-spec-schedule.html</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Once a client approves a concept render, stop typing every sofa, rug, sconce, and drapery spec from scratch. Upload the approved image to automatically generate a structured CSV-ready FF&amp;E schedule with realistic dimensions, material specs, and search keywords for trade vendors.</description>
     </item>
   </channel>
 </rss>

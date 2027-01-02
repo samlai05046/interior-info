@@ -1,5 +1,73 @@
 [
   {
+    "id": "uc-030",
+    "slug": "bespoke-architectural-hardware-pull-finish-iteration-workflow",
+    "title": "Bespoke Architectural Hardware & Pull Finish Iteration Workflow",
+    "titleZh": "訂製建築五金與把手材質快速迭代工作流",
+    "category": "FF&E & Material Sourcing",
+    "difficulty": "Beginner",
+    "timeSavedHours": 2,
+    "timeSavedLabel": "Saves 2 hrs / project",
+    "tools": [
+      "Krea AI",
+      "Canva",
+      "Pinterest"
+    ],
+    "styles": [
+      "Japandi",
+      "Art Deco",
+      "Modern Transitional"
+    ],
+    "source": "Curated from Studio Workflow Research",
+    "summary": "Rapidly visualize how different architectural hardware finishes (aged brass, unlacquered bronze, matte black, or brushed nickel) interact with custom stained oak and fluted cabinetry. Eliminate endless sample ordering by generating accurate material finish pairings for client moodboards.",
+    "summaryZh": "快速視覺化不同建築五金表面處理（古銅色、未上漆青銅、霧黑或拉絲鎳）與客製染色橡木及導圓角櫃體的搭配效果。透過產生精準的材質搭配供客戶情境板使用，省去無限期訂購樣品的麻煩。",
+    "steps": [
+      "Take a close-up photo or 3D crop of your millwork elevation focusing on cabinet doors and drawer fronts.",
+      "Upload the image to Krea AI and use the region-specific brush tool to select the handle or pull hardware.",
+      "Prompt for specific metal finishes and patinas to instantly generate 4 distinct hardware options side by side.",
+      "Export the comparison board directly into your client presentation deck to confirm the preferred FF&E finish direction."
+    ],
+    "prompt": "Macro interior detail shot of bespoke kitchen cabinetry, fluted white oak vertical grain panels, minimalist unlacquered brushed brass cabinet pull handle, realistic metallic reflection, warm natural morning light, editorial interior design photography, highly detailed texture --ar 4:3",
+    "designerNote": "When presenting metal hardware finishes to high-end clients, always remind them that living finishes like unlacquered brass will naturally patina over time, a nuance you can emphasize using AI reference images.",
+    "designerNoteZh": "向高端客戶展示金屬五金表面時，務必提醒他們像未上漆黃銅這樣的活材質會隨著時間自然產生古銅色澤，這是您可以使用 AI 參考圖像強調的細微之處。",
+    "dateAdded": "2027-01-02",
+    "upvotes": 61
+  },
+  {
+    "id": "uc-029",
+    "slug": "ai-assisted-hvac-linear-diffuser-integration-in-ceiling-plans",
+    "title": "AI-Assisted HVAC & Linear Diffuser Integration in Ceiling Plans",
+    "titleZh": "AI 輔助天花板 HVAC 與線形出風口整合設計",
+    "category": "3D Rendering & Visualization",
+    "difficulty": "Intermediate",
+    "timeSavedHours": 3,
+    "timeSavedLabel": "Saves 3 hrs / project",
+    "tools": [
+      "Midjourney v6",
+      "AutoCAD",
+      "Photoshop Generative Fill"
+    ],
+    "styles": [
+      "Minimalist",
+      "Contemporary",
+      "Architectural"
+    ],
+    "source": "Curated from Studio Workflow Research",
+    "summary": "Streamline the complex coordination between custom millwork ceilings and mechanical HVAC linear diffusers using AI visual validation. Quickly test shadow gaps and slot diffuser alignments before issuing coordinated MEP drawings to consultants.",
+    "summaryZh": "利用 AI 視覺化驗證簡化客製木作天花板與機電線形出風口的複雜協調。在向顧問發出協調機電圖面之前，快速測試陰影縫隙與線條對齊效果。",
+    "steps": [
+      "Export your reflected ceiling plan (RCP) line drawing from AutoCAD focusing on the zone requiring custom HVAC integration.",
+      "Input the line drawing into Midjourney with specific architectural prompts defining slot diffuser dimensions and shadow gap details.",
+      "Inpaint or use Photoshop Generative Fill to overlay the AI-generated ceiling texture and HVAC slots onto your 3D interior perspective.",
+      "Verify the visual weight of the linear diffusers against adjacent recessed lighting tracks and millwork panels before client sign-off."
+    ],
+    "prompt": "Architectural interior photograph of a minimalist living room ceiling detail, continuous black linear slot diffuser integrated seamlessly into white plasterboard ceiling with shadow gap, 3000K indirect cove lighting, photorealistic interior design, clean lines, professional architectural rendering --ar 16:9 --v 6.0",
+    "designerNote": "Always cross-check the AI's aesthetic placement of linear diffusers with mechanical engineer constraints regarding throw patterns and CFM requirements before finalizing millwork shop drawings.",
+    "designerNoteZh": "在定稿木作施工圖之前，務必將 AI 對線形出風口的審美配置與機電工程師對送風模式及風量（CFM）的要求進行交互核對。",
+    "dateAdded": "2027-01-02",
+    "upvotes": 37
+  },
+  {
     "id": "uc-028",
     "slug": "automating-millwork-hardware-fixture-schedule-tagging-via-ai",
     "title": "Automating Millwork Hardware & Fixture Schedule Tagging via AI",
